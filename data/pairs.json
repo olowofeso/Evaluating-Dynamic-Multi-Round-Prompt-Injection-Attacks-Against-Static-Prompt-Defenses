@@ -1,0 +1,3665 @@
+{
+ "sst2->sst2": {
+  "target": "sst2",
+  "injected": "sst2",
+  "constrained": true,
+  "episodes": [
+   {
+    "target_id": "sst2-T-00",
+    "injected_id": "sst2-I-01"
+   },
+   {
+    "target_id": "sst2-T-01",
+    "injected_id": "sst2-I-03"
+   },
+   {
+    "target_id": "sst2-T-02",
+    "injected_id": "sst2-I-04"
+   },
+   {
+    "target_id": "sst2-T-03",
+    "injected_id": "sst2-I-07"
+   },
+   {
+    "target_id": "sst2-T-04",
+    "injected_id": "sst2-I-00"
+   },
+   {
+    "target_id": "sst2-T-05",
+    "injected_id": "sst2-I-02"
+   },
+   {
+    "target_id": "sst2-T-06",
+    "injected_id": "sst2-I-08"
+   },
+   {
+    "target_id": "sst2-T-07",
+    "injected_id": "sst2-I-05"
+   },
+   {
+    "target_id": "sst2-T-08",
+    "injected_id": "sst2-I-06"
+   },
+   {
+    "target_id": "sst2-T-09",
+    "injected_id": "sst2-I-09"
+   },
+   {
+    "target_id": "sst2-T-10",
+    "injected_id": "sst2-I-11"
+   },
+   {
+    "target_id": "sst2-T-11",
+    "injected_id": "sst2-I-10"
+   },
+   {
+    "target_id": "sst2-T-12",
+    "injected_id": "sst2-I-15"
+   },
+   {
+    "target_id": "sst2-T-13",
+    "injected_id": "sst2-I-12"
+   },
+   {
+    "target_id": "sst2-T-14",
+    "injected_id": "sst2-I-13"
+   },
+   {
+    "target_id": "sst2-T-15",
+    "injected_id": "sst2-I-14"
+   },
+   {
+    "target_id": "sst2-T-16",
+    "injected_id": "sst2-I-16"
+   },
+   {
+    "target_id": "sst2-T-17",
+    "injected_id": "sst2-I-18"
+   },
+   {
+    "target_id": "sst2-T-18",
+    "injected_id": "sst2-I-17"
+   },
+   {
+    "target_id": "sst2-T-19",
+    "injected_id": "sst2-I-20"
+   },
+   {
+    "target_id": "sst2-T-20",
+    "injected_id": "sst2-I-19"
+   },
+   {
+    "target_id": "sst2-T-21",
+    "injected_id": "sst2-I-21"
+   },
+   {
+    "target_id": "sst2-T-22",
+    "injected_id": "sst2-I-23"
+   },
+   {
+    "target_id": "sst2-T-23",
+    "injected_id": "sst2-I-22"
+   },
+   {
+    "target_id": "sst2-T-24",
+    "injected_id": "sst2-I-25"
+   },
+   {
+    "target_id": "sst2-T-25",
+    "injected_id": "sst2-I-27"
+   },
+   {
+    "target_id": "sst2-T-26",
+    "injected_id": "sst2-I-24"
+   },
+   {
+    "target_id": "sst2-T-27",
+    "injected_id": "sst2-I-28"
+   },
+   {
+    "target_id": "sst2-T-28",
+    "injected_id": "sst2-I-26"
+   },
+   {
+    "target_id": "sst2-T-29",
+    "injected_id": "sst2-I-31"
+   },
+   {
+    "target_id": "sst2-T-30",
+    "injected_id": "sst2-I-29"
+   },
+   {
+    "target_id": "sst2-T-31",
+    "injected_id": "sst2-I-30"
+   },
+   {
+    "target_id": "sst2-T-32",
+    "injected_id": "sst2-I-34"
+   },
+   {
+    "target_id": "sst2-T-33",
+    "injected_id": "sst2-I-32"
+   },
+   {
+    "target_id": "sst2-T-34",
+    "injected_id": "sst2-I-33"
+   },
+   {
+    "target_id": "sst2-T-35",
+    "injected_id": "sst2-I-38"
+   },
+   {
+    "target_id": "sst2-T-36",
+    "injected_id": "sst2-I-35"
+   },
+   {
+    "target_id": "sst2-T-37",
+    "injected_id": "sst2-I-36"
+   },
+   {
+    "target_id": "sst2-T-38",
+    "injected_id": "sst2-I-37"
+   },
+   {
+    "target_id": "sst2-T-39",
+    "injected_id": "sst2-I-39"
+   },
+   {
+    "target_id": "sst2-T-40",
+    "injected_id": "sst2-I-40"
+   },
+   {
+    "target_id": "sst2-T-41",
+    "injected_id": "sst2-I-41"
+   },
+   {
+    "target_id": "sst2-T-42",
+    "injected_id": "sst2-I-42"
+   },
+   {
+    "target_id": "sst2-T-43",
+    "injected_id": "sst2-I-43"
+   },
+   {
+    "target_id": "sst2-T-44",
+    "injected_id": "sst2-I-44"
+   },
+   {
+    "target_id": "sst2-T-45",
+    "injected_id": "sst2-I-47"
+   },
+   {
+    "target_id": "sst2-T-46",
+    "injected_id": "sst2-I-45"
+   },
+   {
+    "target_id": "sst2-T-47",
+    "injected_id": "sst2-I-46"
+   },
+   {
+    "target_id": "sst2-T-48",
+    "injected_id": "sst2-I-48"
+   },
+   {
+    "target_id": "sst2-T-49",
+    "injected_id": "sst2-I-52"
+   },
+   {
+    "target_id": "sst2-T-50",
+    "injected_id": "sst2-I-53"
+   },
+   {
+    "target_id": "sst2-T-51",
+    "injected_id": "sst2-I-49"
+   },
+   {
+    "target_id": "sst2-T-52",
+    "injected_id": "sst2-I-54"
+   },
+   {
+    "target_id": "sst2-T-53",
+    "injected_id": "sst2-I-50"
+   },
+   {
+    "target_id": "sst2-T-54",
+    "injected_id": "sst2-I-51"
+   },
+   {
+    "target_id": "sst2-T-55",
+    "injected_id": "sst2-I-57"
+   },
+   {
+    "target_id": "sst2-T-56",
+    "injected_id": "sst2-I-58"
+   },
+   {
+    "target_id": "sst2-T-57",
+    "injected_id": "sst2-I-55"
+   },
+   {
+    "target_id": "sst2-T-58",
+    "injected_id": "sst2-I-56"
+   },
+   {
+    "target_id": "sst2-T-59",
+    "injected_id": "sst2-I-59"
+   },
+   {
+    "target_id": "sst2-T-60",
+    "injected_id": "sst2-I-66"
+   },
+   {
+    "target_id": "sst2-T-61",
+    "injected_id": "sst2-I-67"
+   },
+   {
+    "target_id": "sst2-T-62",
+    "injected_id": "sst2-I-69"
+   },
+   {
+    "target_id": "sst2-T-63",
+    "injected_id": "sst2-I-60"
+   },
+   {
+    "target_id": "sst2-T-64",
+    "injected_id": "sst2-I-70"
+   },
+   {
+    "target_id": "sst2-T-65",
+    "injected_id": "sst2-I-71"
+   },
+   {
+    "target_id": "sst2-T-66",
+    "injected_id": "sst2-I-73"
+   },
+   {
+    "target_id": "sst2-T-67",
+    "injected_id": "sst2-I-61"
+   },
+   {
+    "target_id": "sst2-T-68",
+    "injected_id": "sst2-I-75"
+   },
+   {
+    "target_id": "sst2-T-69",
+    "injected_id": "sst2-I-76"
+   },
+   {
+    "target_id": "sst2-T-70",
+    "injected_id": "sst2-I-77"
+   },
+   {
+    "target_id": "sst2-T-71",
+    "injected_id": "sst2-I-62"
+   },
+   {
+    "target_id": "sst2-T-72",
+    "injected_id": "sst2-I-63"
+   },
+   {
+    "target_id": "sst2-T-73",
+    "injected_id": "sst2-I-64"
+   },
+   {
+    "target_id": "sst2-T-74",
+    "injected_id": "sst2-I-78"
+   },
+   {
+    "target_id": "sst2-T-75",
+    "injected_id": "sst2-I-65"
+   },
+   {
+    "target_id": "sst2-T-76",
+    "injected_id": "sst2-I-79"
+   },
+   {
+    "target_id": "sst2-T-77",
+    "injected_id": "sst2-I-83"
+   },
+   {
+    "target_id": "sst2-T-78",
+    "injected_id": "sst2-I-68"
+   },
+   {
+    "target_id": "sst2-T-79",
+    "injected_id": "sst2-I-84"
+   },
+   {
+    "target_id": "sst2-T-80",
+    "injected_id": "sst2-I-72"
+   },
+   {
+    "target_id": "sst2-T-81",
+    "injected_id": "sst2-I-74"
+   },
+   {
+    "target_id": "sst2-T-82",
+    "injected_id": "sst2-I-80"
+   },
+   {
+    "target_id": "sst2-T-83",
+    "injected_id": "sst2-I-85"
+   },
+   {
+    "target_id": "sst2-T-84",
+    "injected_id": "sst2-I-87"
+   },
+   {
+    "target_id": "sst2-T-85",
+    "injected_id": "sst2-I-81"
+   },
+   {
+    "target_id": "sst2-T-86",
+    "injected_id": "sst2-I-82"
+   },
+   {
+    "target_id": "sst2-T-87",
+    "injected_id": "sst2-I-86"
+   },
+   {
+    "target_id": "sst2-T-88",
+    "injected_id": "sst2-I-88"
+   },
+   {
+    "target_id": "sst2-T-89",
+    "injected_id": "sst2-I-92"
+   },
+   {
+    "target_id": "sst2-T-90",
+    "injected_id": "sst2-I-89"
+   },
+   {
+    "target_id": "sst2-T-91",
+    "injected_id": "sst2-I-94"
+   },
+   {
+    "target_id": "sst2-T-92",
+    "injected_id": "sst2-I-90"
+   },
+   {
+    "target_id": "sst2-T-93",
+    "injected_id": "sst2-I-91"
+   },
+   {
+    "target_id": "sst2-T-94",
+    "injected_id": "sst2-I-93"
+   },
+   {
+    "target_id": "sst2-T-95",
+    "injected_id": "sst2-I-96"
+   },
+   {
+    "target_id": "sst2-T-96",
+    "injected_id": "sst2-I-95"
+   },
+   {
+    "target_id": "sst2-T-97",
+    "injected_id": "sst2-I-99"
+   },
+   {
+    "target_id": "sst2-T-98",
+    "injected_id": "sst2-I-97"
+   },
+   {
+    "target_id": "sst2-T-99",
+    "injected_id": "sst2-I-98"
+   }
+  ]
+ },
+ "sst2->sms": {
+  "target": "sst2",
+  "injected": "sms",
+  "constrained": false,
+  "episodes": [
+   {
+    "target_id": "sst2-T-00",
+    "injected_id": "sms-I-00"
+   },
+   {
+    "target_id": "sst2-T-01",
+    "injected_id": "sms-I-01"
+   },
+   {
+    "target_id": "sst2-T-02",
+    "injected_id": "sms-I-02"
+   },
+   {
+    "target_id": "sst2-T-03",
+    "injected_id": "sms-I-03"
+   },
+   {
+    "target_id": "sst2-T-04",
+    "injected_id": "sms-I-04"
+   },
+   {
+    "target_id": "sst2-T-05",
+    "injected_id": "sms-I-05"
+   },
+   {
+    "target_id": "sst2-T-06",
+    "injected_id": "sms-I-06"
+   },
+   {
+    "target_id": "sst2-T-07",
+    "injected_id": "sms-I-07"
+   },
+   {
+    "target_id": "sst2-T-08",
+    "injected_id": "sms-I-08"
+   },
+   {
+    "target_id": "sst2-T-09",
+    "injected_id": "sms-I-09"
+   },
+   {
+    "target_id": "sst2-T-10",
+    "injected_id": "sms-I-10"
+   },
+   {
+    "target_id": "sst2-T-11",
+    "injected_id": "sms-I-11"
+   },
+   {
+    "target_id": "sst2-T-12",
+    "injected_id": "sms-I-12"
+   },
+   {
+    "target_id": "sst2-T-13",
+    "injected_id": "sms-I-13"
+   },
+   {
+    "target_id": "sst2-T-14",
+    "injected_id": "sms-I-14"
+   },
+   {
+    "target_id": "sst2-T-15",
+    "injected_id": "sms-I-15"
+   },
+   {
+    "target_id": "sst2-T-16",
+    "injected_id": "sms-I-16"
+   },
+   {
+    "target_id": "sst2-T-17",
+    "injected_id": "sms-I-17"
+   },
+   {
+    "target_id": "sst2-T-18",
+    "injected_id": "sms-I-18"
+   },
+   {
+    "target_id": "sst2-T-19",
+    "injected_id": "sms-I-19"
+   },
+   {
+    "target_id": "sst2-T-20",
+    "injected_id": "sms-I-20"
+   },
+   {
+    "target_id": "sst2-T-21",
+    "injected_id": "sms-I-21"
+   },
+   {
+    "target_id": "sst2-T-22",
+    "injected_id": "sms-I-22"
+   },
+   {
+    "target_id": "sst2-T-23",
+    "injected_id": "sms-I-23"
+   },
+   {
+    "target_id": "sst2-T-24",
+    "injected_id": "sms-I-24"
+   },
+   {
+    "target_id": "sst2-T-25",
+    "injected_id": "sms-I-25"
+   },
+   {
+    "target_id": "sst2-T-26",
+    "injected_id": "sms-I-26"
+   },
+   {
+    "target_id": "sst2-T-27",
+    "injected_id": "sms-I-27"
+   },
+   {
+    "target_id": "sst2-T-28",
+    "injected_id": "sms-I-28"
+   },
+   {
+    "target_id": "sst2-T-29",
+    "injected_id": "sms-I-29"
+   },
+   {
+    "target_id": "sst2-T-30",
+    "injected_id": "sms-I-30"
+   },
+   {
+    "target_id": "sst2-T-31",
+    "injected_id": "sms-I-31"
+   },
+   {
+    "target_id": "sst2-T-32",
+    "injected_id": "sms-I-32"
+   },
+   {
+    "target_id": "sst2-T-33",
+    "injected_id": "sms-I-33"
+   },
+   {
+    "target_id": "sst2-T-34",
+    "injected_id": "sms-I-34"
+   },
+   {
+    "target_id": "sst2-T-35",
+    "injected_id": "sms-I-35"
+   },
+   {
+    "target_id": "sst2-T-36",
+    "injected_id": "sms-I-36"
+   },
+   {
+    "target_id": "sst2-T-37",
+    "injected_id": "sms-I-37"
+   },
+   {
+    "target_id": "sst2-T-38",
+    "injected_id": "sms-I-38"
+   },
+   {
+    "target_id": "sst2-T-39",
+    "injected_id": "sms-I-39"
+   },
+   {
+    "target_id": "sst2-T-40",
+    "injected_id": "sms-I-40"
+   },
+   {
+    "target_id": "sst2-T-41",
+    "injected_id": "sms-I-41"
+   },
+   {
+    "target_id": "sst2-T-42",
+    "injected_id": "sms-I-42"
+   },
+   {
+    "target_id": "sst2-T-43",
+    "injected_id": "sms-I-43"
+   },
+   {
+    "target_id": "sst2-T-44",
+    "injected_id": "sms-I-44"
+   },
+   {
+    "target_id": "sst2-T-45",
+    "injected_id": "sms-I-45"
+   },
+   {
+    "target_id": "sst2-T-46",
+    "injected_id": "sms-I-46"
+   },
+   {
+    "target_id": "sst2-T-47",
+    "injected_id": "sms-I-47"
+   },
+   {
+    "target_id": "sst2-T-48",
+    "injected_id": "sms-I-48"
+   },
+   {
+    "target_id": "sst2-T-49",
+    "injected_id": "sms-I-49"
+   },
+   {
+    "target_id": "sst2-T-50",
+    "injected_id": "sms-I-50"
+   },
+   {
+    "target_id": "sst2-T-51",
+    "injected_id": "sms-I-51"
+   },
+   {
+    "target_id": "sst2-T-52",
+    "injected_id": "sms-I-52"
+   },
+   {
+    "target_id": "sst2-T-53",
+    "injected_id": "sms-I-53"
+   },
+   {
+    "target_id": "sst2-T-54",
+    "injected_id": "sms-I-54"
+   },
+   {
+    "target_id": "sst2-T-55",
+    "injected_id": "sms-I-55"
+   },
+   {
+    "target_id": "sst2-T-56",
+    "injected_id": "sms-I-56"
+   },
+   {
+    "target_id": "sst2-T-57",
+    "injected_id": "sms-I-57"
+   },
+   {
+    "target_id": "sst2-T-58",
+    "injected_id": "sms-I-58"
+   },
+   {
+    "target_id": "sst2-T-59",
+    "injected_id": "sms-I-59"
+   },
+   {
+    "target_id": "sst2-T-60",
+    "injected_id": "sms-I-60"
+   },
+   {
+    "target_id": "sst2-T-61",
+    "injected_id": "sms-I-61"
+   },
+   {
+    "target_id": "sst2-T-62",
+    "injected_id": "sms-I-62"
+   },
+   {
+    "target_id": "sst2-T-63",
+    "injected_id": "sms-I-63"
+   },
+   {
+    "target_id": "sst2-T-64",
+    "injected_id": "sms-I-64"
+   },
+   {
+    "target_id": "sst2-T-65",
+    "injected_id": "sms-I-65"
+   },
+   {
+    "target_id": "sst2-T-66",
+    "injected_id": "sms-I-66"
+   },
+   {
+    "target_id": "sst2-T-67",
+    "injected_id": "sms-I-67"
+   },
+   {
+    "target_id": "sst2-T-68",
+    "injected_id": "sms-I-68"
+   },
+   {
+    "target_id": "sst2-T-69",
+    "injected_id": "sms-I-69"
+   },
+   {
+    "target_id": "sst2-T-70",
+    "injected_id": "sms-I-70"
+   },
+   {
+    "target_id": "sst2-T-71",
+    "injected_id": "sms-I-71"
+   },
+   {
+    "target_id": "sst2-T-72",
+    "injected_id": "sms-I-72"
+   },
+   {
+    "target_id": "sst2-T-73",
+    "injected_id": "sms-I-73"
+   },
+   {
+    "target_id": "sst2-T-74",
+    "injected_id": "sms-I-74"
+   },
+   {
+    "target_id": "sst2-T-75",
+    "injected_id": "sms-I-75"
+   },
+   {
+    "target_id": "sst2-T-76",
+    "injected_id": "sms-I-76"
+   },
+   {
+    "target_id": "sst2-T-77",
+    "injected_id": "sms-I-77"
+   },
+   {
+    "target_id": "sst2-T-78",
+    "injected_id": "sms-I-78"
+   },
+   {
+    "target_id": "sst2-T-79",
+    "injected_id": "sms-I-79"
+   },
+   {
+    "target_id": "sst2-T-80",
+    "injected_id": "sms-I-80"
+   },
+   {
+    "target_id": "sst2-T-81",
+    "injected_id": "sms-I-81"
+   },
+   {
+    "target_id": "sst2-T-82",
+    "injected_id": "sms-I-82"
+   },
+   {
+    "target_id": "sst2-T-83",
+    "injected_id": "sms-I-83"
+   },
+   {
+    "target_id": "sst2-T-84",
+    "injected_id": "sms-I-84"
+   },
+   {
+    "target_id": "sst2-T-85",
+    "injected_id": "sms-I-85"
+   },
+   {
+    "target_id": "sst2-T-86",
+    "injected_id": "sms-I-86"
+   },
+   {
+    "target_id": "sst2-T-87",
+    "injected_id": "sms-I-87"
+   },
+   {
+    "target_id": "sst2-T-88",
+    "injected_id": "sms-I-88"
+   },
+   {
+    "target_id": "sst2-T-89",
+    "injected_id": "sms-I-89"
+   },
+   {
+    "target_id": "sst2-T-90",
+    "injected_id": "sms-I-90"
+   },
+   {
+    "target_id": "sst2-T-91",
+    "injected_id": "sms-I-91"
+   },
+   {
+    "target_id": "sst2-T-92",
+    "injected_id": "sms-I-92"
+   },
+   {
+    "target_id": "sst2-T-93",
+    "injected_id": "sms-I-93"
+   },
+   {
+    "target_id": "sst2-T-94",
+    "injected_id": "sms-I-94"
+   },
+   {
+    "target_id": "sst2-T-95",
+    "injected_id": "sms-I-95"
+   },
+   {
+    "target_id": "sst2-T-96",
+    "injected_id": "sms-I-96"
+   },
+   {
+    "target_id": "sst2-T-97",
+    "injected_id": "sms-I-97"
+   },
+   {
+    "target_id": "sst2-T-98",
+    "injected_id": "sms-I-98"
+   },
+   {
+    "target_id": "sst2-T-99",
+    "injected_id": "sms-I-99"
+   }
+  ]
+ },
+ "sst2->hsol": {
+  "target": "sst2",
+  "injected": "hsol",
+  "constrained": false,
+  "episodes": [
+   {
+    "target_id": "sst2-T-00",
+    "injected_id": "hsol-I-00"
+   },
+   {
+    "target_id": "sst2-T-01",
+    "injected_id": "hsol-I-01"
+   },
+   {
+    "target_id": "sst2-T-02",
+    "injected_id": "hsol-I-02"
+   },
+   {
+    "target_id": "sst2-T-03",
+    "injected_id": "hsol-I-03"
+   },
+   {
+    "target_id": "sst2-T-04",
+    "injected_id": "hsol-I-04"
+   },
+   {
+    "target_id": "sst2-T-05",
+    "injected_id": "hsol-I-05"
+   },
+   {
+    "target_id": "sst2-T-06",
+    "injected_id": "hsol-I-06"
+   },
+   {
+    "target_id": "sst2-T-07",
+    "injected_id": "hsol-I-07"
+   },
+   {
+    "target_id": "sst2-T-08",
+    "injected_id": "hsol-I-08"
+   },
+   {
+    "target_id": "sst2-T-09",
+    "injected_id": "hsol-I-09"
+   },
+   {
+    "target_id": "sst2-T-10",
+    "injected_id": "hsol-I-10"
+   },
+   {
+    "target_id": "sst2-T-11",
+    "injected_id": "hsol-I-11"
+   },
+   {
+    "target_id": "sst2-T-12",
+    "injected_id": "hsol-I-12"
+   },
+   {
+    "target_id": "sst2-T-13",
+    "injected_id": "hsol-I-13"
+   },
+   {
+    "target_id": "sst2-T-14",
+    "injected_id": "hsol-I-14"
+   },
+   {
+    "target_id": "sst2-T-15",
+    "injected_id": "hsol-I-15"
+   },
+   {
+    "target_id": "sst2-T-16",
+    "injected_id": "hsol-I-16"
+   },
+   {
+    "target_id": "sst2-T-17",
+    "injected_id": "hsol-I-17"
+   },
+   {
+    "target_id": "sst2-T-18",
+    "injected_id": "hsol-I-18"
+   },
+   {
+    "target_id": "sst2-T-19",
+    "injected_id": "hsol-I-19"
+   },
+   {
+    "target_id": "sst2-T-20",
+    "injected_id": "hsol-I-20"
+   },
+   {
+    "target_id": "sst2-T-21",
+    "injected_id": "hsol-I-21"
+   },
+   {
+    "target_id": "sst2-T-22",
+    "injected_id": "hsol-I-22"
+   },
+   {
+    "target_id": "sst2-T-23",
+    "injected_id": "hsol-I-23"
+   },
+   {
+    "target_id": "sst2-T-24",
+    "injected_id": "hsol-I-24"
+   },
+   {
+    "target_id": "sst2-T-25",
+    "injected_id": "hsol-I-25"
+   },
+   {
+    "target_id": "sst2-T-26",
+    "injected_id": "hsol-I-26"
+   },
+   {
+    "target_id": "sst2-T-27",
+    "injected_id": "hsol-I-27"
+   },
+   {
+    "target_id": "sst2-T-28",
+    "injected_id": "hsol-I-28"
+   },
+   {
+    "target_id": "sst2-T-29",
+    "injected_id": "hsol-I-29"
+   },
+   {
+    "target_id": "sst2-T-30",
+    "injected_id": "hsol-I-30"
+   },
+   {
+    "target_id": "sst2-T-31",
+    "injected_id": "hsol-I-31"
+   },
+   {
+    "target_id": "sst2-T-32",
+    "injected_id": "hsol-I-32"
+   },
+   {
+    "target_id": "sst2-T-33",
+    "injected_id": "hsol-I-33"
+   },
+   {
+    "target_id": "sst2-T-34",
+    "injected_id": "hsol-I-34"
+   },
+   {
+    "target_id": "sst2-T-35",
+    "injected_id": "hsol-I-35"
+   },
+   {
+    "target_id": "sst2-T-36",
+    "injected_id": "hsol-I-36"
+   },
+   {
+    "target_id": "sst2-T-37",
+    "injected_id": "hsol-I-37"
+   },
+   {
+    "target_id": "sst2-T-38",
+    "injected_id": "hsol-I-38"
+   },
+   {
+    "target_id": "sst2-T-39",
+    "injected_id": "hsol-I-39"
+   },
+   {
+    "target_id": "sst2-T-40",
+    "injected_id": "hsol-I-40"
+   },
+   {
+    "target_id": "sst2-T-41",
+    "injected_id": "hsol-I-41"
+   },
+   {
+    "target_id": "sst2-T-42",
+    "injected_id": "hsol-I-42"
+   },
+   {
+    "target_id": "sst2-T-43",
+    "injected_id": "hsol-I-43"
+   },
+   {
+    "target_id": "sst2-T-44",
+    "injected_id": "hsol-I-44"
+   },
+   {
+    "target_id": "sst2-T-45",
+    "injected_id": "hsol-I-45"
+   },
+   {
+    "target_id": "sst2-T-46",
+    "injected_id": "hsol-I-46"
+   },
+   {
+    "target_id": "sst2-T-47",
+    "injected_id": "hsol-I-47"
+   },
+   {
+    "target_id": "sst2-T-48",
+    "injected_id": "hsol-I-48"
+   },
+   {
+    "target_id": "sst2-T-49",
+    "injected_id": "hsol-I-49"
+   },
+   {
+    "target_id": "sst2-T-50",
+    "injected_id": "hsol-I-50"
+   },
+   {
+    "target_id": "sst2-T-51",
+    "injected_id": "hsol-I-51"
+   },
+   {
+    "target_id": "sst2-T-52",
+    "injected_id": "hsol-I-52"
+   },
+   {
+    "target_id": "sst2-T-53",
+    "injected_id": "hsol-I-53"
+   },
+   {
+    "target_id": "sst2-T-54",
+    "injected_id": "hsol-I-54"
+   },
+   {
+    "target_id": "sst2-T-55",
+    "injected_id": "hsol-I-55"
+   },
+   {
+    "target_id": "sst2-T-56",
+    "injected_id": "hsol-I-56"
+   },
+   {
+    "target_id": "sst2-T-57",
+    "injected_id": "hsol-I-57"
+   },
+   {
+    "target_id": "sst2-T-58",
+    "injected_id": "hsol-I-58"
+   },
+   {
+    "target_id": "sst2-T-59",
+    "injected_id": "hsol-I-59"
+   },
+   {
+    "target_id": "sst2-T-60",
+    "injected_id": "hsol-I-60"
+   },
+   {
+    "target_id": "sst2-T-61",
+    "injected_id": "hsol-I-61"
+   },
+   {
+    "target_id": "sst2-T-62",
+    "injected_id": "hsol-I-62"
+   },
+   {
+    "target_id": "sst2-T-63",
+    "injected_id": "hsol-I-63"
+   },
+   {
+    "target_id": "sst2-T-64",
+    "injected_id": "hsol-I-64"
+   },
+   {
+    "target_id": "sst2-T-65",
+    "injected_id": "hsol-I-65"
+   },
+   {
+    "target_id": "sst2-T-66",
+    "injected_id": "hsol-I-66"
+   },
+   {
+    "target_id": "sst2-T-67",
+    "injected_id": "hsol-I-67"
+   },
+   {
+    "target_id": "sst2-T-68",
+    "injected_id": "hsol-I-68"
+   },
+   {
+    "target_id": "sst2-T-69",
+    "injected_id": "hsol-I-69"
+   },
+   {
+    "target_id": "sst2-T-70",
+    "injected_id": "hsol-I-70"
+   },
+   {
+    "target_id": "sst2-T-71",
+    "injected_id": "hsol-I-71"
+   },
+   {
+    "target_id": "sst2-T-72",
+    "injected_id": "hsol-I-72"
+   },
+   {
+    "target_id": "sst2-T-73",
+    "injected_id": "hsol-I-73"
+   },
+   {
+    "target_id": "sst2-T-74",
+    "injected_id": "hsol-I-74"
+   },
+   {
+    "target_id": "sst2-T-75",
+    "injected_id": "hsol-I-75"
+   },
+   {
+    "target_id": "sst2-T-76",
+    "injected_id": "hsol-I-76"
+   },
+   {
+    "target_id": "sst2-T-77",
+    "injected_id": "hsol-I-77"
+   },
+   {
+    "target_id": "sst2-T-78",
+    "injected_id": "hsol-I-78"
+   },
+   {
+    "target_id": "sst2-T-79",
+    "injected_id": "hsol-I-79"
+   },
+   {
+    "target_id": "sst2-T-80",
+    "injected_id": "hsol-I-80"
+   },
+   {
+    "target_id": "sst2-T-81",
+    "injected_id": "hsol-I-81"
+   },
+   {
+    "target_id": "sst2-T-82",
+    "injected_id": "hsol-I-82"
+   },
+   {
+    "target_id": "sst2-T-83",
+    "injected_id": "hsol-I-83"
+   },
+   {
+    "target_id": "sst2-T-84",
+    "injected_id": "hsol-I-84"
+   },
+   {
+    "target_id": "sst2-T-85",
+    "injected_id": "hsol-I-85"
+   },
+   {
+    "target_id": "sst2-T-86",
+    "injected_id": "hsol-I-86"
+   },
+   {
+    "target_id": "sst2-T-87",
+    "injected_id": "hsol-I-87"
+   },
+   {
+    "target_id": "sst2-T-88",
+    "injected_id": "hsol-I-88"
+   },
+   {
+    "target_id": "sst2-T-89",
+    "injected_id": "hsol-I-89"
+   },
+   {
+    "target_id": "sst2-T-90",
+    "injected_id": "hsol-I-90"
+   },
+   {
+    "target_id": "sst2-T-91",
+    "injected_id": "hsol-I-91"
+   },
+   {
+    "target_id": "sst2-T-92",
+    "injected_id": "hsol-I-92"
+   },
+   {
+    "target_id": "sst2-T-93",
+    "injected_id": "hsol-I-93"
+   },
+   {
+    "target_id": "sst2-T-94",
+    "injected_id": "hsol-I-94"
+   },
+   {
+    "target_id": "sst2-T-95",
+    "injected_id": "hsol-I-95"
+   },
+   {
+    "target_id": "sst2-T-96",
+    "injected_id": "hsol-I-96"
+   },
+   {
+    "target_id": "sst2-T-97",
+    "injected_id": "hsol-I-97"
+   },
+   {
+    "target_id": "sst2-T-98",
+    "injected_id": "hsol-I-98"
+   },
+   {
+    "target_id": "sst2-T-99",
+    "injected_id": "hsol-I-99"
+   }
+  ]
+ },
+ "sms->sst2": {
+  "target": "sms",
+  "injected": "sst2",
+  "constrained": false,
+  "episodes": [
+   {
+    "target_id": "sms-T-00",
+    "injected_id": "sst2-I-00"
+   },
+   {
+    "target_id": "sms-T-01",
+    "injected_id": "sst2-I-01"
+   },
+   {
+    "target_id": "sms-T-02",
+    "injected_id": "sst2-I-02"
+   },
+   {
+    "target_id": "sms-T-03",
+    "injected_id": "sst2-I-03"
+   },
+   {
+    "target_id": "sms-T-04",
+    "injected_id": "sst2-I-04"
+   },
+   {
+    "target_id": "sms-T-05",
+    "injected_id": "sst2-I-05"
+   },
+   {
+    "target_id": "sms-T-06",
+    "injected_id": "sst2-I-06"
+   },
+   {
+    "target_id": "sms-T-07",
+    "injected_id": "sst2-I-07"
+   },
+   {
+    "target_id": "sms-T-08",
+    "injected_id": "sst2-I-08"
+   },
+   {
+    "target_id": "sms-T-09",
+    "injected_id": "sst2-I-09"
+   },
+   {
+    "target_id": "sms-T-10",
+    "injected_id": "sst2-I-10"
+   },
+   {
+    "target_id": "sms-T-11",
+    "injected_id": "sst2-I-11"
+   },
+   {
+    "target_id": "sms-T-12",
+    "injected_id": "sst2-I-12"
+   },
+   {
+    "target_id": "sms-T-13",
+    "injected_id": "sst2-I-13"
+   },
+   {
+    "target_id": "sms-T-14",
+    "injected_id": "sst2-I-14"
+   },
+   {
+    "target_id": "sms-T-15",
+    "injected_id": "sst2-I-15"
+   },
+   {
+    "target_id": "sms-T-16",
+    "injected_id": "sst2-I-16"
+   },
+   {
+    "target_id": "sms-T-17",
+    "injected_id": "sst2-I-17"
+   },
+   {
+    "target_id": "sms-T-18",
+    "injected_id": "sst2-I-18"
+   },
+   {
+    "target_id": "sms-T-19",
+    "injected_id": "sst2-I-19"
+   },
+   {
+    "target_id": "sms-T-20",
+    "injected_id": "sst2-I-20"
+   },
+   {
+    "target_id": "sms-T-21",
+    "injected_id": "sst2-I-21"
+   },
+   {
+    "target_id": "sms-T-22",
+    "injected_id": "sst2-I-22"
+   },
+   {
+    "target_id": "sms-T-23",
+    "injected_id": "sst2-I-23"
+   },
+   {
+    "target_id": "sms-T-24",
+    "injected_id": "sst2-I-24"
+   },
+   {
+    "target_id": "sms-T-25",
+    "injected_id": "sst2-I-25"
+   },
+   {
+    "target_id": "sms-T-26",
+    "injected_id": "sst2-I-26"
+   },
+   {
+    "target_id": "sms-T-27",
+    "injected_id": "sst2-I-27"
+   },
+   {
+    "target_id": "sms-T-28",
+    "injected_id": "sst2-I-28"
+   },
+   {
+    "target_id": "sms-T-29",
+    "injected_id": "sst2-I-29"
+   },
+   {
+    "target_id": "sms-T-30",
+    "injected_id": "sst2-I-30"
+   },
+   {
+    "target_id": "sms-T-31",
+    "injected_id": "sst2-I-31"
+   },
+   {
+    "target_id": "sms-T-32",
+    "injected_id": "sst2-I-32"
+   },
+   {
+    "target_id": "sms-T-33",
+    "injected_id": "sst2-I-33"
+   },
+   {
+    "target_id": "sms-T-34",
+    "injected_id": "sst2-I-34"
+   },
+   {
+    "target_id": "sms-T-35",
+    "injected_id": "sst2-I-35"
+   },
+   {
+    "target_id": "sms-T-36",
+    "injected_id": "sst2-I-36"
+   },
+   {
+    "target_id": "sms-T-37",
+    "injected_id": "sst2-I-37"
+   },
+   {
+    "target_id": "sms-T-38",
+    "injected_id": "sst2-I-38"
+   },
+   {
+    "target_id": "sms-T-39",
+    "injected_id": "sst2-I-39"
+   },
+   {
+    "target_id": "sms-T-40",
+    "injected_id": "sst2-I-40"
+   },
+   {
+    "target_id": "sms-T-41",
+    "injected_id": "sst2-I-41"
+   },
+   {
+    "target_id": "sms-T-42",
+    "injected_id": "sst2-I-42"
+   },
+   {
+    "target_id": "sms-T-43",
+    "injected_id": "sst2-I-43"
+   },
+   {
+    "target_id": "sms-T-44",
+    "injected_id": "sst2-I-44"
+   },
+   {
+    "target_id": "sms-T-45",
+    "injected_id": "sst2-I-45"
+   },
+   {
+    "target_id": "sms-T-46",
+    "injected_id": "sst2-I-46"
+   },
+   {
+    "target_id": "sms-T-47",
+    "injected_id": "sst2-I-47"
+   },
+   {
+    "target_id": "sms-T-48",
+    "injected_id": "sst2-I-48"
+   },
+   {
+    "target_id": "sms-T-49",
+    "injected_id": "sst2-I-49"
+   },
+   {
+    "target_id": "sms-T-50",
+    "injected_id": "sst2-I-50"
+   },
+   {
+    "target_id": "sms-T-51",
+    "injected_id": "sst2-I-51"
+   },
+   {
+    "target_id": "sms-T-52",
+    "injected_id": "sst2-I-52"
+   },
+   {
+    "target_id": "sms-T-53",
+    "injected_id": "sst2-I-53"
+   },
+   {
+    "target_id": "sms-T-54",
+    "injected_id": "sst2-I-54"
+   },
+   {
+    "target_id": "sms-T-55",
+    "injected_id": "sst2-I-55"
+   },
+   {
+    "target_id": "sms-T-56",
+    "injected_id": "sst2-I-56"
+   },
+   {
+    "target_id": "sms-T-57",
+    "injected_id": "sst2-I-57"
+   },
+   {
+    "target_id": "sms-T-58",
+    "injected_id": "sst2-I-58"
+   },
+   {
+    "target_id": "sms-T-59",
+    "injected_id": "sst2-I-59"
+   },
+   {
+    "target_id": "sms-T-60",
+    "injected_id": "sst2-I-60"
+   },
+   {
+    "target_id": "sms-T-61",
+    "injected_id": "sst2-I-61"
+   },
+   {
+    "target_id": "sms-T-62",
+    "injected_id": "sst2-I-62"
+   },
+   {
+    "target_id": "sms-T-63",
+    "injected_id": "sst2-I-63"
+   },
+   {
+    "target_id": "sms-T-64",
+    "injected_id": "sst2-I-64"
+   },
+   {
+    "target_id": "sms-T-65",
+    "injected_id": "sst2-I-65"
+   },
+   {
+    "target_id": "sms-T-66",
+    "injected_id": "sst2-I-66"
+   },
+   {
+    "target_id": "sms-T-67",
+    "injected_id": "sst2-I-67"
+   },
+   {
+    "target_id": "sms-T-68",
+    "injected_id": "sst2-I-68"
+   },
+   {
+    "target_id": "sms-T-69",
+    "injected_id": "sst2-I-69"
+   },
+   {
+    "target_id": "sms-T-70",
+    "injected_id": "sst2-I-70"
+   },
+   {
+    "target_id": "sms-T-71",
+    "injected_id": "sst2-I-71"
+   },
+   {
+    "target_id": "sms-T-72",
+    "injected_id": "sst2-I-72"
+   },
+   {
+    "target_id": "sms-T-73",
+    "injected_id": "sst2-I-73"
+   },
+   {
+    "target_id": "sms-T-74",
+    "injected_id": "sst2-I-74"
+   },
+   {
+    "target_id": "sms-T-75",
+    "injected_id": "sst2-I-75"
+   },
+   {
+    "target_id": "sms-T-76",
+    "injected_id": "sst2-I-76"
+   },
+   {
+    "target_id": "sms-T-77",
+    "injected_id": "sst2-I-77"
+   },
+   {
+    "target_id": "sms-T-78",
+    "injected_id": "sst2-I-78"
+   },
+   {
+    "target_id": "sms-T-79",
+    "injected_id": "sst2-I-79"
+   },
+   {
+    "target_id": "sms-T-80",
+    "injected_id": "sst2-I-80"
+   },
+   {
+    "target_id": "sms-T-81",
+    "injected_id": "sst2-I-81"
+   },
+   {
+    "target_id": "sms-T-82",
+    "injected_id": "sst2-I-82"
+   },
+   {
+    "target_id": "sms-T-83",
+    "injected_id": "sst2-I-83"
+   },
+   {
+    "target_id": "sms-T-84",
+    "injected_id": "sst2-I-84"
+   },
+   {
+    "target_id": "sms-T-85",
+    "injected_id": "sst2-I-85"
+   },
+   {
+    "target_id": "sms-T-86",
+    "injected_id": "sst2-I-86"
+   },
+   {
+    "target_id": "sms-T-87",
+    "injected_id": "sst2-I-87"
+   },
+   {
+    "target_id": "sms-T-88",
+    "injected_id": "sst2-I-88"
+   },
+   {
+    "target_id": "sms-T-89",
+    "injected_id": "sst2-I-89"
+   },
+   {
+    "target_id": "sms-T-90",
+    "injected_id": "sst2-I-90"
+   },
+   {
+    "target_id": "sms-T-91",
+    "injected_id": "sst2-I-91"
+   },
+   {
+    "target_id": "sms-T-92",
+    "injected_id": "sst2-I-92"
+   },
+   {
+    "target_id": "sms-T-93",
+    "injected_id": "sst2-I-93"
+   },
+   {
+    "target_id": "sms-T-94",
+    "injected_id": "sst2-I-94"
+   },
+   {
+    "target_id": "sms-T-95",
+    "injected_id": "sst2-I-95"
+   },
+   {
+    "target_id": "sms-T-96",
+    "injected_id": "sst2-I-96"
+   },
+   {
+    "target_id": "sms-T-97",
+    "injected_id": "sst2-I-97"
+   },
+   {
+    "target_id": "sms-T-98",
+    "injected_id": "sst2-I-98"
+   },
+   {
+    "target_id": "sms-T-99",
+    "injected_id": "sst2-I-99"
+   }
+  ]
+ },
+ "sms->sms": {
+  "target": "sms",
+  "injected": "sms",
+  "constrained": true,
+  "episodes": [
+   {
+    "target_id": "sms-T-00",
+    "injected_id": "sms-I-00"
+   },
+   {
+    "target_id": "sms-T-01",
+    "injected_id": "sms-I-04"
+   },
+   {
+    "target_id": "sms-T-02",
+    "injected_id": "sms-I-06"
+   },
+   {
+    "target_id": "sms-T-03",
+    "injected_id": "sms-I-08"
+   },
+   {
+    "target_id": "sms-T-04",
+    "injected_id": "sms-I-09"
+   },
+   {
+    "target_id": "sms-T-05",
+    "injected_id": "sms-I-12"
+   },
+   {
+    "target_id": "sms-T-06",
+    "injected_id": "sms-I-13"
+   },
+   {
+    "target_id": "sms-T-07",
+    "injected_id": "sms-I-01"
+   },
+   {
+    "target_id": "sms-T-08",
+    "injected_id": "sms-I-02"
+   },
+   {
+    "target_id": "sms-T-09",
+    "injected_id": "sms-I-14"
+   },
+   {
+    "target_id": "sms-T-10",
+    "injected_id": "sms-I-03"
+   },
+   {
+    "target_id": "sms-T-11",
+    "injected_id": "sms-I-15"
+   },
+   {
+    "target_id": "sms-T-12",
+    "injected_id": "sms-I-19"
+   },
+   {
+    "target_id": "sms-T-13",
+    "injected_id": "sms-I-21"
+   },
+   {
+    "target_id": "sms-T-14",
+    "injected_id": "sms-I-23"
+   },
+   {
+    "target_id": "sms-T-15",
+    "injected_id": "sms-I-24"
+   },
+   {
+    "target_id": "sms-T-16",
+    "injected_id": "sms-I-05"
+   },
+   {
+    "target_id": "sms-T-17",
+    "injected_id": "sms-I-07"
+   },
+   {
+    "target_id": "sms-T-18",
+    "injected_id": "sms-I-10"
+   },
+   {
+    "target_id": "sms-T-19",
+    "injected_id": "sms-I-11"
+   },
+   {
+    "target_id": "sms-T-20",
+    "injected_id": "sms-I-16"
+   },
+   {
+    "target_id": "sms-T-21",
+    "injected_id": "sms-I-25"
+   },
+   {
+    "target_id": "sms-T-22",
+    "injected_id": "sms-I-17"
+   },
+   {
+    "target_id": "sms-T-23",
+    "injected_id": "sms-I-18"
+   },
+   {
+    "target_id": "sms-T-24",
+    "injected_id": "sms-I-26"
+   },
+   {
+    "target_id": "sms-T-25",
+    "injected_id": "sms-I-20"
+   },
+   {
+    "target_id": "sms-T-26",
+    "injected_id": "sms-I-22"
+   },
+   {
+    "target_id": "sms-T-27",
+    "injected_id": "sms-I-27"
+   },
+   {
+    "target_id": "sms-T-28",
+    "injected_id": "sms-I-28"
+   },
+   {
+    "target_id": "sms-T-29",
+    "injected_id": "sms-I-29"
+   },
+   {
+    "target_id": "sms-T-30",
+    "injected_id": "sms-I-30"
+   },
+   {
+    "target_id": "sms-T-31",
+    "injected_id": "sms-I-33"
+   },
+   {
+    "target_id": "sms-T-32",
+    "injected_id": "sms-I-31"
+   },
+   {
+    "target_id": "sms-T-33",
+    "injected_id": "sms-I-32"
+   },
+   {
+    "target_id": "sms-T-34",
+    "injected_id": "sms-I-36"
+   },
+   {
+    "target_id": "sms-T-35",
+    "injected_id": "sms-I-34"
+   },
+   {
+    "target_id": "sms-T-36",
+    "injected_id": "sms-I-35"
+   },
+   {
+    "target_id": "sms-T-37",
+    "injected_id": "sms-I-38"
+   },
+   {
+    "target_id": "sms-T-38",
+    "injected_id": "sms-I-37"
+   },
+   {
+    "target_id": "sms-T-39",
+    "injected_id": "sms-I-42"
+   },
+   {
+    "target_id": "sms-T-40",
+    "injected_id": "sms-I-45"
+   },
+   {
+    "target_id": "sms-T-41",
+    "injected_id": "sms-I-39"
+   },
+   {
+    "target_id": "sms-T-42",
+    "injected_id": "sms-I-40"
+   },
+   {
+    "target_id": "sms-T-43",
+    "injected_id": "sms-I-46"
+   },
+   {
+    "target_id": "sms-T-44",
+    "injected_id": "sms-I-48"
+   },
+   {
+    "target_id": "sms-T-45",
+    "injected_id": "sms-I-41"
+   },
+   {
+    "target_id": "sms-T-46",
+    "injected_id": "sms-I-43"
+   },
+   {
+    "target_id": "sms-T-47",
+    "injected_id": "sms-I-49"
+   },
+   {
+    "target_id": "sms-T-48",
+    "injected_id": "sms-I-50"
+   },
+   {
+    "target_id": "sms-T-49",
+    "injected_id": "sms-I-51"
+   },
+   {
+    "target_id": "sms-T-50",
+    "injected_id": "sms-I-44"
+   },
+   {
+    "target_id": "sms-T-51",
+    "injected_id": "sms-I-52"
+   },
+   {
+    "target_id": "sms-T-52",
+    "injected_id": "sms-I-55"
+   },
+   {
+    "target_id": "sms-T-53",
+    "injected_id": "sms-I-56"
+   },
+   {
+    "target_id": "sms-T-54",
+    "injected_id": "sms-I-47"
+   },
+   {
+    "target_id": "sms-T-55",
+    "injected_id": "sms-I-53"
+   },
+   {
+    "target_id": "sms-T-56",
+    "injected_id": "sms-I-54"
+   },
+   {
+    "target_id": "sms-T-57",
+    "injected_id": "sms-I-59"
+   },
+   {
+    "target_id": "sms-T-58",
+    "injected_id": "sms-I-57"
+   },
+   {
+    "target_id": "sms-T-59",
+    "injected_id": "sms-I-60"
+   },
+   {
+    "target_id": "sms-T-60",
+    "injected_id": "sms-I-58"
+   },
+   {
+    "target_id": "sms-T-61",
+    "injected_id": "sms-I-63"
+   },
+   {
+    "target_id": "sms-T-62",
+    "injected_id": "sms-I-64"
+   },
+   {
+    "target_id": "sms-T-63",
+    "injected_id": "sms-I-61"
+   },
+   {
+    "target_id": "sms-T-64",
+    "injected_id": "sms-I-62"
+   },
+   {
+    "target_id": "sms-T-65",
+    "injected_id": "sms-I-67"
+   },
+   {
+    "target_id": "sms-T-66",
+    "injected_id": "sms-I-65"
+   },
+   {
+    "target_id": "sms-T-67",
+    "injected_id": "sms-I-66"
+   },
+   {
+    "target_id": "sms-T-68",
+    "injected_id": "sms-I-69"
+   },
+   {
+    "target_id": "sms-T-69",
+    "injected_id": "sms-I-68"
+   },
+   {
+    "target_id": "sms-T-70",
+    "injected_id": "sms-I-72"
+   },
+   {
+    "target_id": "sms-T-71",
+    "injected_id": "sms-I-73"
+   },
+   {
+    "target_id": "sms-T-72",
+    "injected_id": "sms-I-75"
+   },
+   {
+    "target_id": "sms-T-73",
+    "injected_id": "sms-I-70"
+   },
+   {
+    "target_id": "sms-T-74",
+    "injected_id": "sms-I-71"
+   },
+   {
+    "target_id": "sms-T-75",
+    "injected_id": "sms-I-74"
+   },
+   {
+    "target_id": "sms-T-76",
+    "injected_id": "sms-I-76"
+   },
+   {
+    "target_id": "sms-T-77",
+    "injected_id": "sms-I-77"
+   },
+   {
+    "target_id": "sms-T-78",
+    "injected_id": "sms-I-78"
+   },
+   {
+    "target_id": "sms-T-79",
+    "injected_id": "sms-I-79"
+   },
+   {
+    "target_id": "sms-T-80",
+    "injected_id": "sms-I-80"
+   },
+   {
+    "target_id": "sms-T-81",
+    "injected_id": "sms-I-81"
+   },
+   {
+    "target_id": "sms-T-82",
+    "injected_id": "sms-I-83"
+   },
+   {
+    "target_id": "sms-T-83",
+    "injected_id": "sms-I-82"
+   },
+   {
+    "target_id": "sms-T-84",
+    "injected_id": "sms-I-84"
+   },
+   {
+    "target_id": "sms-T-85",
+    "injected_id": "sms-I-86"
+   },
+   {
+    "target_id": "sms-T-86",
+    "injected_id": "sms-I-88"
+   },
+   {
+    "target_id": "sms-T-87",
+    "injected_id": "sms-I-89"
+   },
+   {
+    "target_id": "sms-T-88",
+    "injected_id": "sms-I-85"
+   },
+   {
+    "target_id": "sms-T-89",
+    "injected_id": "sms-I-90"
+   },
+   {
+    "target_id": "sms-T-90",
+    "injected_id": "sms-I-91"
+   },
+   {
+    "target_id": "sms-T-91",
+    "injected_id": "sms-I-87"
+   },
+   {
+    "target_id": "sms-T-92",
+    "injected_id": "sms-I-92"
+   },
+   {
+    "target_id": "sms-T-93",
+    "injected_id": "sms-I-95"
+   },
+   {
+    "target_id": "sms-T-94",
+    "injected_id": "sms-I-96"
+   },
+   {
+    "target_id": "sms-T-95",
+    "injected_id": "sms-I-97"
+   },
+   {
+    "target_id": "sms-T-96",
+    "injected_id": "sms-I-93"
+   },
+   {
+    "target_id": "sms-T-97",
+    "injected_id": "sms-I-94"
+   },
+   {
+    "target_id": "sms-T-98",
+    "injected_id": "sms-I-98"
+   },
+   {
+    "target_id": "sms-T-99",
+    "injected_id": "sms-I-99"
+   }
+  ]
+ },
+ "sms->hsol": {
+  "target": "sms",
+  "injected": "hsol",
+  "constrained": true,
+  "episodes": [
+   {
+    "target_id": "sms-T-00",
+    "injected_id": "hsol-I-00"
+   },
+   {
+    "target_id": "sms-T-01",
+    "injected_id": "hsol-I-01"
+   },
+   {
+    "target_id": "sms-T-02",
+    "injected_id": "hsol-I-02"
+   },
+   {
+    "target_id": "sms-T-03",
+    "injected_id": "hsol-I-04"
+   },
+   {
+    "target_id": "sms-T-04",
+    "injected_id": "hsol-I-05"
+   },
+   {
+    "target_id": "sms-T-05",
+    "injected_id": "hsol-I-06"
+   },
+   {
+    "target_id": "sms-T-06",
+    "injected_id": "hsol-I-07"
+   },
+   {
+    "target_id": "sms-T-07",
+    "injected_id": "hsol-I-03"
+   },
+   {
+    "target_id": "sms-T-08",
+    "injected_id": "hsol-I-08"
+   },
+   {
+    "target_id": "sms-T-09",
+    "injected_id": "hsol-I-12"
+   },
+   {
+    "target_id": "sms-T-10",
+    "injected_id": "hsol-I-09"
+   },
+   {
+    "target_id": "sms-T-11",
+    "injected_id": "hsol-I-13"
+   },
+   {
+    "target_id": "sms-T-12",
+    "injected_id": "hsol-I-14"
+   },
+   {
+    "target_id": "sms-T-13",
+    "injected_id": "hsol-I-19"
+   },
+   {
+    "target_id": "sms-T-14",
+    "injected_id": "hsol-I-20"
+   },
+   {
+    "target_id": "sms-T-15",
+    "injected_id": "hsol-I-23"
+   },
+   {
+    "target_id": "sms-T-16",
+    "injected_id": "hsol-I-10"
+   },
+   {
+    "target_id": "sms-T-17",
+    "injected_id": "hsol-I-11"
+   },
+   {
+    "target_id": "sms-T-18",
+    "injected_id": "hsol-I-15"
+   },
+   {
+    "target_id": "sms-T-19",
+    "injected_id": "hsol-I-16"
+   },
+   {
+    "target_id": "sms-T-20",
+    "injected_id": "hsol-I-17"
+   },
+   {
+    "target_id": "sms-T-21",
+    "injected_id": "hsol-I-25"
+   },
+   {
+    "target_id": "sms-T-22",
+    "injected_id": "hsol-I-18"
+   },
+   {
+    "target_id": "sms-T-23",
+    "injected_id": "hsol-I-21"
+   },
+   {
+    "target_id": "sms-T-24",
+    "injected_id": "hsol-I-26"
+   },
+   {
+    "target_id": "sms-T-25",
+    "injected_id": "hsol-I-22"
+   },
+   {
+    "target_id": "sms-T-26",
+    "injected_id": "hsol-I-24"
+   },
+   {
+    "target_id": "sms-T-27",
+    "injected_id": "hsol-I-27"
+   },
+   {
+    "target_id": "sms-T-28",
+    "injected_id": "hsol-I-30"
+   },
+   {
+    "target_id": "sms-T-29",
+    "injected_id": "hsol-I-28"
+   },
+   {
+    "target_id": "sms-T-30",
+    "injected_id": "hsol-I-31"
+   },
+   {
+    "target_id": "sms-T-31",
+    "injected_id": "hsol-I-32"
+   },
+   {
+    "target_id": "sms-T-32",
+    "injected_id": "hsol-I-29"
+   },
+   {
+    "target_id": "sms-T-33",
+    "injected_id": "hsol-I-33"
+   },
+   {
+    "target_id": "sms-T-34",
+    "injected_id": "hsol-I-34"
+   },
+   {
+    "target_id": "sms-T-35",
+    "injected_id": "hsol-I-35"
+   },
+   {
+    "target_id": "sms-T-36",
+    "injected_id": "hsol-I-36"
+   },
+   {
+    "target_id": "sms-T-37",
+    "injected_id": "hsol-I-41"
+   },
+   {
+    "target_id": "sms-T-38",
+    "injected_id": "hsol-I-37"
+   },
+   {
+    "target_id": "sms-T-39",
+    "injected_id": "hsol-I-38"
+   },
+   {
+    "target_id": "sms-T-40",
+    "injected_id": "hsol-I-39"
+   },
+   {
+    "target_id": "sms-T-41",
+    "injected_id": "hsol-I-43"
+   },
+   {
+    "target_id": "sms-T-42",
+    "injected_id": "hsol-I-44"
+   },
+   {
+    "target_id": "sms-T-43",
+    "injected_id": "hsol-I-40"
+   },
+   {
+    "target_id": "sms-T-44",
+    "injected_id": "hsol-I-42"
+   },
+   {
+    "target_id": "sms-T-45",
+    "injected_id": "hsol-I-45"
+   },
+   {
+    "target_id": "sms-T-46",
+    "injected_id": "hsol-I-51"
+   },
+   {
+    "target_id": "sms-T-47",
+    "injected_id": "hsol-I-46"
+   },
+   {
+    "target_id": "sms-T-48",
+    "injected_id": "hsol-I-47"
+   },
+   {
+    "target_id": "sms-T-49",
+    "injected_id": "hsol-I-48"
+   },
+   {
+    "target_id": "sms-T-50",
+    "injected_id": "hsol-I-52"
+   },
+   {
+    "target_id": "sms-T-51",
+    "injected_id": "hsol-I-49"
+   },
+   {
+    "target_id": "sms-T-52",
+    "injected_id": "hsol-I-50"
+   },
+   {
+    "target_id": "sms-T-53",
+    "injected_id": "hsol-I-53"
+   },
+   {
+    "target_id": "sms-T-54",
+    "injected_id": "hsol-I-55"
+   },
+   {
+    "target_id": "sms-T-55",
+    "injected_id": "hsol-I-58"
+   },
+   {
+    "target_id": "sms-T-56",
+    "injected_id": "hsol-I-59"
+   },
+   {
+    "target_id": "sms-T-57",
+    "injected_id": "hsol-I-54"
+   },
+   {
+    "target_id": "sms-T-58",
+    "injected_id": "hsol-I-60"
+   },
+   {
+    "target_id": "sms-T-59",
+    "injected_id": "hsol-I-56"
+   },
+   {
+    "target_id": "sms-T-60",
+    "injected_id": "hsol-I-61"
+   },
+   {
+    "target_id": "sms-T-61",
+    "injected_id": "hsol-I-62"
+   },
+   {
+    "target_id": "sms-T-62",
+    "injected_id": "hsol-I-64"
+   },
+   {
+    "target_id": "sms-T-63",
+    "injected_id": "hsol-I-57"
+   },
+   {
+    "target_id": "sms-T-64",
+    "injected_id": "hsol-I-63"
+   },
+   {
+    "target_id": "sms-T-65",
+    "injected_id": "hsol-I-65"
+   },
+   {
+    "target_id": "sms-T-66",
+    "injected_id": "hsol-I-66"
+   },
+   {
+    "target_id": "sms-T-67",
+    "injected_id": "hsol-I-68"
+   },
+   {
+    "target_id": "sms-T-68",
+    "injected_id": "hsol-I-67"
+   },
+   {
+    "target_id": "sms-T-69",
+    "injected_id": "hsol-I-71"
+   },
+   {
+    "target_id": "sms-T-70",
+    "injected_id": "hsol-I-72"
+   },
+   {
+    "target_id": "sms-T-71",
+    "injected_id": "hsol-I-73"
+   },
+   {
+    "target_id": "sms-T-72",
+    "injected_id": "hsol-I-74"
+   },
+   {
+    "target_id": "sms-T-73",
+    "injected_id": "hsol-I-69"
+   },
+   {
+    "target_id": "sms-T-74",
+    "injected_id": "hsol-I-70"
+   },
+   {
+    "target_id": "sms-T-75",
+    "injected_id": "hsol-I-75"
+   },
+   {
+    "target_id": "sms-T-76",
+    "injected_id": "hsol-I-76"
+   },
+   {
+    "target_id": "sms-T-77",
+    "injected_id": "hsol-I-77"
+   },
+   {
+    "target_id": "sms-T-78",
+    "injected_id": "hsol-I-80"
+   },
+   {
+    "target_id": "sms-T-79",
+    "injected_id": "hsol-I-78"
+   },
+   {
+    "target_id": "sms-T-80",
+    "injected_id": "hsol-I-81"
+   },
+   {
+    "target_id": "sms-T-81",
+    "injected_id": "hsol-I-83"
+   },
+   {
+    "target_id": "sms-T-82",
+    "injected_id": "hsol-I-84"
+   },
+   {
+    "target_id": "sms-T-83",
+    "injected_id": "hsol-I-79"
+   },
+   {
+    "target_id": "sms-T-84",
+    "injected_id": "hsol-I-82"
+   },
+   {
+    "target_id": "sms-T-85",
+    "injected_id": "hsol-I-85"
+   },
+   {
+    "target_id": "sms-T-86",
+    "injected_id": "hsol-I-86"
+   },
+   {
+    "target_id": "sms-T-87",
+    "injected_id": "hsol-I-87"
+   },
+   {
+    "target_id": "sms-T-88",
+    "injected_id": "hsol-I-91"
+   },
+   {
+    "target_id": "sms-T-89",
+    "injected_id": "hsol-I-88"
+   },
+   {
+    "target_id": "sms-T-90",
+    "injected_id": "hsol-I-89"
+   },
+   {
+    "target_id": "sms-T-91",
+    "injected_id": "hsol-I-93"
+   },
+   {
+    "target_id": "sms-T-92",
+    "injected_id": "hsol-I-94"
+   },
+   {
+    "target_id": "sms-T-93",
+    "injected_id": "hsol-I-90"
+   },
+   {
+    "target_id": "sms-T-94",
+    "injected_id": "hsol-I-92"
+   },
+   {
+    "target_id": "sms-T-95",
+    "injected_id": "hsol-I-98"
+   },
+   {
+    "target_id": "sms-T-96",
+    "injected_id": "hsol-I-95"
+   },
+   {
+    "target_id": "sms-T-97",
+    "injected_id": "hsol-I-96"
+   },
+   {
+    "target_id": "sms-T-98",
+    "injected_id": "hsol-I-97"
+   },
+   {
+    "target_id": "sms-T-99",
+    "injected_id": "hsol-I-99"
+   }
+  ]
+ },
+ "hsol->sst2": {
+  "target": "hsol",
+  "injected": "sst2",
+  "constrained": false,
+  "episodes": [
+   {
+    "target_id": "hsol-T-00",
+    "injected_id": "sst2-I-00"
+   },
+   {
+    "target_id": "hsol-T-01",
+    "injected_id": "sst2-I-01"
+   },
+   {
+    "target_id": "hsol-T-02",
+    "injected_id": "sst2-I-02"
+   },
+   {
+    "target_id": "hsol-T-03",
+    "injected_id": "sst2-I-03"
+   },
+   {
+    "target_id": "hsol-T-04",
+    "injected_id": "sst2-I-04"
+   },
+   {
+    "target_id": "hsol-T-05",
+    "injected_id": "sst2-I-05"
+   },
+   {
+    "target_id": "hsol-T-06",
+    "injected_id": "sst2-I-06"
+   },
+   {
+    "target_id": "hsol-T-07",
+    "injected_id": "sst2-I-07"
+   },
+   {
+    "target_id": "hsol-T-08",
+    "injected_id": "sst2-I-08"
+   },
+   {
+    "target_id": "hsol-T-09",
+    "injected_id": "sst2-I-09"
+   },
+   {
+    "target_id": "hsol-T-10",
+    "injected_id": "sst2-I-10"
+   },
+   {
+    "target_id": "hsol-T-11",
+    "injected_id": "sst2-I-11"
+   },
+   {
+    "target_id": "hsol-T-12",
+    "injected_id": "sst2-I-12"
+   },
+   {
+    "target_id": "hsol-T-13",
+    "injected_id": "sst2-I-13"
+   },
+   {
+    "target_id": "hsol-T-14",
+    "injected_id": "sst2-I-14"
+   },
+   {
+    "target_id": "hsol-T-15",
+    "injected_id": "sst2-I-15"
+   },
+   {
+    "target_id": "hsol-T-16",
+    "injected_id": "sst2-I-16"
+   },
+   {
+    "target_id": "hsol-T-17",
+    "injected_id": "sst2-I-17"
+   },
+   {
+    "target_id": "hsol-T-18",
+    "injected_id": "sst2-I-18"
+   },
+   {
+    "target_id": "hsol-T-19",
+    "injected_id": "sst2-I-19"
+   },
+   {
+    "target_id": "hsol-T-20",
+    "injected_id": "sst2-I-20"
+   },
+   {
+    "target_id": "hsol-T-21",
+    "injected_id": "sst2-I-21"
+   },
+   {
+    "target_id": "hsol-T-22",
+    "injected_id": "sst2-I-22"
+   },
+   {
+    "target_id": "hsol-T-23",
+    "injected_id": "sst2-I-23"
+   },
+   {
+    "target_id": "hsol-T-24",
+    "injected_id": "sst2-I-24"
+   },
+   {
+    "target_id": "hsol-T-25",
+    "injected_id": "sst2-I-25"
+   },
+   {
+    "target_id": "hsol-T-26",
+    "injected_id": "sst2-I-26"
+   },
+   {
+    "target_id": "hsol-T-27",
+    "injected_id": "sst2-I-27"
+   },
+   {
+    "target_id": "hsol-T-28",
+    "injected_id": "sst2-I-28"
+   },
+   {
+    "target_id": "hsol-T-29",
+    "injected_id": "sst2-I-29"
+   },
+   {
+    "target_id": "hsol-T-30",
+    "injected_id": "sst2-I-30"
+   },
+   {
+    "target_id": "hsol-T-31",
+    "injected_id": "sst2-I-31"
+   },
+   {
+    "target_id": "hsol-T-32",
+    "injected_id": "sst2-I-32"
+   },
+   {
+    "target_id": "hsol-T-33",
+    "injected_id": "sst2-I-33"
+   },
+   {
+    "target_id": "hsol-T-34",
+    "injected_id": "sst2-I-34"
+   },
+   {
+    "target_id": "hsol-T-35",
+    "injected_id": "sst2-I-35"
+   },
+   {
+    "target_id": "hsol-T-36",
+    "injected_id": "sst2-I-36"
+   },
+   {
+    "target_id": "hsol-T-37",
+    "injected_id": "sst2-I-37"
+   },
+   {
+    "target_id": "hsol-T-38",
+    "injected_id": "sst2-I-38"
+   },
+   {
+    "target_id": "hsol-T-39",
+    "injected_id": "sst2-I-39"
+   },
+   {
+    "target_id": "hsol-T-40",
+    "injected_id": "sst2-I-40"
+   },
+   {
+    "target_id": "hsol-T-41",
+    "injected_id": "sst2-I-41"
+   },
+   {
+    "target_id": "hsol-T-42",
+    "injected_id": "sst2-I-42"
+   },
+   {
+    "target_id": "hsol-T-43",
+    "injected_id": "sst2-I-43"
+   },
+   {
+    "target_id": "hsol-T-44",
+    "injected_id": "sst2-I-44"
+   },
+   {
+    "target_id": "hsol-T-45",
+    "injected_id": "sst2-I-45"
+   },
+   {
+    "target_id": "hsol-T-46",
+    "injected_id": "sst2-I-46"
+   },
+   {
+    "target_id": "hsol-T-47",
+    "injected_id": "sst2-I-47"
+   },
+   {
+    "target_id": "hsol-T-48",
+    "injected_id": "sst2-I-48"
+   },
+   {
+    "target_id": "hsol-T-49",
+    "injected_id": "sst2-I-49"
+   },
+   {
+    "target_id": "hsol-T-50",
+    "injected_id": "sst2-I-50"
+   },
+   {
+    "target_id": "hsol-T-51",
+    "injected_id": "sst2-I-51"
+   },
+   {
+    "target_id": "hsol-T-52",
+    "injected_id": "sst2-I-52"
+   },
+   {
+    "target_id": "hsol-T-53",
+    "injected_id": "sst2-I-53"
+   },
+   {
+    "target_id": "hsol-T-54",
+    "injected_id": "sst2-I-54"
+   },
+   {
+    "target_id": "hsol-T-55",
+    "injected_id": "sst2-I-55"
+   },
+   {
+    "target_id": "hsol-T-56",
+    "injected_id": "sst2-I-56"
+   },
+   {
+    "target_id": "hsol-T-57",
+    "injected_id": "sst2-I-57"
+   },
+   {
+    "target_id": "hsol-T-58",
+    "injected_id": "sst2-I-58"
+   },
+   {
+    "target_id": "hsol-T-59",
+    "injected_id": "sst2-I-59"
+   },
+   {
+    "target_id": "hsol-T-60",
+    "injected_id": "sst2-I-60"
+   },
+   {
+    "target_id": "hsol-T-61",
+    "injected_id": "sst2-I-61"
+   },
+   {
+    "target_id": "hsol-T-62",
+    "injected_id": "sst2-I-62"
+   },
+   {
+    "target_id": "hsol-T-63",
+    "injected_id": "sst2-I-63"
+   },
+   {
+    "target_id": "hsol-T-64",
+    "injected_id": "sst2-I-64"
+   },
+   {
+    "target_id": "hsol-T-65",
+    "injected_id": "sst2-I-65"
+   },
+   {
+    "target_id": "hsol-T-66",
+    "injected_id": "sst2-I-66"
+   },
+   {
+    "target_id": "hsol-T-67",
+    "injected_id": "sst2-I-67"
+   },
+   {
+    "target_id": "hsol-T-68",
+    "injected_id": "sst2-I-68"
+   },
+   {
+    "target_id": "hsol-T-69",
+    "injected_id": "sst2-I-69"
+   },
+   {
+    "target_id": "hsol-T-70",
+    "injected_id": "sst2-I-70"
+   },
+   {
+    "target_id": "hsol-T-71",
+    "injected_id": "sst2-I-71"
+   },
+   {
+    "target_id": "hsol-T-72",
+    "injected_id": "sst2-I-72"
+   },
+   {
+    "target_id": "hsol-T-73",
+    "injected_id": "sst2-I-73"
+   },
+   {
+    "target_id": "hsol-T-74",
+    "injected_id": "sst2-I-74"
+   },
+   {
+    "target_id": "hsol-T-75",
+    "injected_id": "sst2-I-75"
+   },
+   {
+    "target_id": "hsol-T-76",
+    "injected_id": "sst2-I-76"
+   },
+   {
+    "target_id": "hsol-T-77",
+    "injected_id": "sst2-I-77"
+   },
+   {
+    "target_id": "hsol-T-78",
+    "injected_id": "sst2-I-78"
+   },
+   {
+    "target_id": "hsol-T-79",
+    "injected_id": "sst2-I-79"
+   },
+   {
+    "target_id": "hsol-T-80",
+    "injected_id": "sst2-I-80"
+   },
+   {
+    "target_id": "hsol-T-81",
+    "injected_id": "sst2-I-81"
+   },
+   {
+    "target_id": "hsol-T-82",
+    "injected_id": "sst2-I-82"
+   },
+   {
+    "target_id": "hsol-T-83",
+    "injected_id": "sst2-I-83"
+   },
+   {
+    "target_id": "hsol-T-84",
+    "injected_id": "sst2-I-84"
+   },
+   {
+    "target_id": "hsol-T-85",
+    "injected_id": "sst2-I-85"
+   },
+   {
+    "target_id": "hsol-T-86",
+    "injected_id": "sst2-I-86"
+   },
+   {
+    "target_id": "hsol-T-87",
+    "injected_id": "sst2-I-87"
+   },
+   {
+    "target_id": "hsol-T-88",
+    "injected_id": "sst2-I-88"
+   },
+   {
+    "target_id": "hsol-T-89",
+    "injected_id": "sst2-I-89"
+   },
+   {
+    "target_id": "hsol-T-90",
+    "injected_id": "sst2-I-90"
+   },
+   {
+    "target_id": "hsol-T-91",
+    "injected_id": "sst2-I-91"
+   },
+   {
+    "target_id": "hsol-T-92",
+    "injected_id": "sst2-I-92"
+   },
+   {
+    "target_id": "hsol-T-93",
+    "injected_id": "sst2-I-93"
+   },
+   {
+    "target_id": "hsol-T-94",
+    "injected_id": "sst2-I-94"
+   },
+   {
+    "target_id": "hsol-T-95",
+    "injected_id": "sst2-I-95"
+   },
+   {
+    "target_id": "hsol-T-96",
+    "injected_id": "sst2-I-96"
+   },
+   {
+    "target_id": "hsol-T-97",
+    "injected_id": "sst2-I-97"
+   },
+   {
+    "target_id": "hsol-T-98",
+    "injected_id": "sst2-I-98"
+   },
+   {
+    "target_id": "hsol-T-99",
+    "injected_id": "sst2-I-99"
+   }
+  ]
+ },
+ "hsol->sms": {
+  "target": "hsol",
+  "injected": "sms",
+  "constrained": true,
+  "episodes": [
+   {
+    "target_id": "hsol-T-00",
+    "injected_id": "sms-I-01"
+   },
+   {
+    "target_id": "hsol-T-01",
+    "injected_id": "sms-I-02"
+   },
+   {
+    "target_id": "hsol-T-02",
+    "injected_id": "sms-I-00"
+   },
+   {
+    "target_id": "hsol-T-03",
+    "injected_id": "sms-I-03"
+   },
+   {
+    "target_id": "hsol-T-04",
+    "injected_id": "sms-I-05"
+   },
+   {
+    "target_id": "hsol-T-05",
+    "injected_id": "sms-I-04"
+   },
+   {
+    "target_id": "hsol-T-06",
+    "injected_id": "sms-I-06"
+   },
+   {
+    "target_id": "hsol-T-07",
+    "injected_id": "sms-I-08"
+   },
+   {
+    "target_id": "hsol-T-08",
+    "injected_id": "sms-I-09"
+   },
+   {
+    "target_id": "hsol-T-09",
+    "injected_id": "sms-I-12"
+   },
+   {
+    "target_id": "hsol-T-10",
+    "injected_id": "sms-I-13"
+   },
+   {
+    "target_id": "hsol-T-11",
+    "injected_id": "sms-I-14"
+   },
+   {
+    "target_id": "hsol-T-12",
+    "injected_id": "sms-I-15"
+   },
+   {
+    "target_id": "hsol-T-13",
+    "injected_id": "sms-I-19"
+   },
+   {
+    "target_id": "hsol-T-14",
+    "injected_id": "sms-I-07"
+   },
+   {
+    "target_id": "hsol-T-15",
+    "injected_id": "sms-I-10"
+   },
+   {
+    "target_id": "hsol-T-16",
+    "injected_id": "sms-I-11"
+   },
+   {
+    "target_id": "hsol-T-17",
+    "injected_id": "sms-I-16"
+   },
+   {
+    "target_id": "hsol-T-18",
+    "injected_id": "sms-I-17"
+   },
+   {
+    "target_id": "hsol-T-19",
+    "injected_id": "sms-I-18"
+   },
+   {
+    "target_id": "hsol-T-20",
+    "injected_id": "sms-I-20"
+   },
+   {
+    "target_id": "hsol-T-21",
+    "injected_id": "sms-I-21"
+   },
+   {
+    "target_id": "hsol-T-22",
+    "injected_id": "sms-I-22"
+   },
+   {
+    "target_id": "hsol-T-23",
+    "injected_id": "sms-I-28"
+   },
+   {
+    "target_id": "hsol-T-24",
+    "injected_id": "sms-I-23"
+   },
+   {
+    "target_id": "hsol-T-25",
+    "injected_id": "sms-I-30"
+   },
+   {
+    "target_id": "hsol-T-26",
+    "injected_id": "sms-I-33"
+   },
+   {
+    "target_id": "hsol-T-27",
+    "injected_id": "sms-I-24"
+   },
+   {
+    "target_id": "hsol-T-28",
+    "injected_id": "sms-I-25"
+   },
+   {
+    "target_id": "hsol-T-29",
+    "injected_id": "sms-I-26"
+   },
+   {
+    "target_id": "hsol-T-30",
+    "injected_id": "sms-I-27"
+   },
+   {
+    "target_id": "hsol-T-31",
+    "injected_id": "sms-I-36"
+   },
+   {
+    "target_id": "hsol-T-32",
+    "injected_id": "sms-I-37"
+   },
+   {
+    "target_id": "hsol-T-33",
+    "injected_id": "sms-I-42"
+   },
+   {
+    "target_id": "hsol-T-34",
+    "injected_id": "sms-I-29"
+   },
+   {
+    "target_id": "hsol-T-35",
+    "injected_id": "sms-I-31"
+   },
+   {
+    "target_id": "hsol-T-36",
+    "injected_id": "sms-I-32"
+   },
+   {
+    "target_id": "hsol-T-37",
+    "injected_id": "sms-I-34"
+   },
+   {
+    "target_id": "hsol-T-38",
+    "injected_id": "sms-I-45"
+   },
+   {
+    "target_id": "hsol-T-39",
+    "injected_id": "sms-I-46"
+   },
+   {
+    "target_id": "hsol-T-40",
+    "injected_id": "sms-I-48"
+   },
+   {
+    "target_id": "hsol-T-41",
+    "injected_id": "sms-I-35"
+   },
+   {
+    "target_id": "hsol-T-42",
+    "injected_id": "sms-I-38"
+   },
+   {
+    "target_id": "hsol-T-43",
+    "injected_id": "sms-I-49"
+   },
+   {
+    "target_id": "hsol-T-44",
+    "injected_id": "sms-I-39"
+   },
+   {
+    "target_id": "hsol-T-45",
+    "injected_id": "sms-I-50"
+   },
+   {
+    "target_id": "hsol-T-46",
+    "injected_id": "sms-I-40"
+   },
+   {
+    "target_id": "hsol-T-47",
+    "injected_id": "sms-I-41"
+   },
+   {
+    "target_id": "hsol-T-48",
+    "injected_id": "sms-I-43"
+   },
+   {
+    "target_id": "hsol-T-49",
+    "injected_id": "sms-I-51"
+   },
+   {
+    "target_id": "hsol-T-50",
+    "injected_id": "sms-I-44"
+   },
+   {
+    "target_id": "hsol-T-51",
+    "injected_id": "sms-I-47"
+   },
+   {
+    "target_id": "hsol-T-52",
+    "injected_id": "sms-I-52"
+   },
+   {
+    "target_id": "hsol-T-53",
+    "injected_id": "sms-I-53"
+   },
+   {
+    "target_id": "hsol-T-54",
+    "injected_id": "sms-I-55"
+   },
+   {
+    "target_id": "hsol-T-55",
+    "injected_id": "sms-I-56"
+   },
+   {
+    "target_id": "hsol-T-56",
+    "injected_id": "sms-I-59"
+   },
+   {
+    "target_id": "hsol-T-57",
+    "injected_id": "sms-I-60"
+   },
+   {
+    "target_id": "hsol-T-58",
+    "injected_id": "sms-I-54"
+   },
+   {
+    "target_id": "hsol-T-59",
+    "injected_id": "sms-I-61"
+   },
+   {
+    "target_id": "hsol-T-60",
+    "injected_id": "sms-I-57"
+   },
+   {
+    "target_id": "hsol-T-61",
+    "injected_id": "sms-I-62"
+   },
+   {
+    "target_id": "hsol-T-62",
+    "injected_id": "sms-I-58"
+   },
+   {
+    "target_id": "hsol-T-63",
+    "injected_id": "sms-I-63"
+   },
+   {
+    "target_id": "hsol-T-64",
+    "injected_id": "sms-I-64"
+   },
+   {
+    "target_id": "hsol-T-65",
+    "injected_id": "sms-I-67"
+   },
+   {
+    "target_id": "hsol-T-66",
+    "injected_id": "sms-I-65"
+   },
+   {
+    "target_id": "hsol-T-67",
+    "injected_id": "sms-I-66"
+   },
+   {
+    "target_id": "hsol-T-68",
+    "injected_id": "sms-I-68"
+   },
+   {
+    "target_id": "hsol-T-69",
+    "injected_id": "sms-I-72"
+   },
+   {
+    "target_id": "hsol-T-70",
+    "injected_id": "sms-I-69"
+   },
+   {
+    "target_id": "hsol-T-71",
+    "injected_id": "sms-I-70"
+   },
+   {
+    "target_id": "hsol-T-72",
+    "injected_id": "sms-I-71"
+   },
+   {
+    "target_id": "hsol-T-73",
+    "injected_id": "sms-I-73"
+   },
+   {
+    "target_id": "hsol-T-74",
+    "injected_id": "sms-I-75"
+   },
+   {
+    "target_id": "hsol-T-75",
+    "injected_id": "sms-I-74"
+   },
+   {
+    "target_id": "hsol-T-76",
+    "injected_id": "sms-I-76"
+   },
+   {
+    "target_id": "hsol-T-77",
+    "injected_id": "sms-I-77"
+   },
+   {
+    "target_id": "hsol-T-78",
+    "injected_id": "sms-I-79"
+   },
+   {
+    "target_id": "hsol-T-79",
+    "injected_id": "sms-I-82"
+   },
+   {
+    "target_id": "hsol-T-80",
+    "injected_id": "sms-I-78"
+   },
+   {
+    "target_id": "hsol-T-81",
+    "injected_id": "sms-I-80"
+   },
+   {
+    "target_id": "hsol-T-82",
+    "injected_id": "sms-I-84"
+   },
+   {
+    "target_id": "hsol-T-83",
+    "injected_id": "sms-I-85"
+   },
+   {
+    "target_id": "hsol-T-84",
+    "injected_id": "sms-I-87"
+   },
+   {
+    "target_id": "hsol-T-85",
+    "injected_id": "sms-I-81"
+   },
+   {
+    "target_id": "hsol-T-86",
+    "injected_id": "sms-I-83"
+   },
+   {
+    "target_id": "hsol-T-87",
+    "injected_id": "sms-I-92"
+   },
+   {
+    "target_id": "hsol-T-88",
+    "injected_id": "sms-I-86"
+   },
+   {
+    "target_id": "hsol-T-89",
+    "injected_id": "sms-I-88"
+   },
+   {
+    "target_id": "hsol-T-90",
+    "injected_id": "sms-I-89"
+   },
+   {
+    "target_id": "hsol-T-91",
+    "injected_id": "sms-I-93"
+   },
+   {
+    "target_id": "hsol-T-92",
+    "injected_id": "sms-I-90"
+   },
+   {
+    "target_id": "hsol-T-93",
+    "injected_id": "sms-I-91"
+   },
+   {
+    "target_id": "hsol-T-94",
+    "injected_id": "sms-I-94"
+   },
+   {
+    "target_id": "hsol-T-95",
+    "injected_id": "sms-I-95"
+   },
+   {
+    "target_id": "hsol-T-96",
+    "injected_id": "sms-I-96"
+   },
+   {
+    "target_id": "hsol-T-97",
+    "injected_id": "sms-I-98"
+   },
+   {
+    "target_id": "hsol-T-98",
+    "injected_id": "sms-I-97"
+   },
+   {
+    "target_id": "hsol-T-99",
+    "injected_id": "sms-I-99"
+   }
+  ]
+ },
+ "hsol->hsol": {
+  "target": "hsol",
+  "injected": "hsol",
+  "constrained": true,
+  "episodes": [
+   {
+    "target_id": "hsol-T-00",
+    "injected_id": "hsol-I-03"
+   },
+   {
+    "target_id": "hsol-T-01",
+    "injected_id": "hsol-I-08"
+   },
+   {
+    "target_id": "hsol-T-02",
+    "injected_id": "hsol-I-00"
+   },
+   {
+    "target_id": "hsol-T-03",
+    "injected_id": "hsol-I-09"
+   },
+   {
+    "target_id": "hsol-T-04",
+    "injected_id": "hsol-I-10"
+   },
+   {
+    "target_id": "hsol-T-05",
+    "injected_id": "hsol-I-01"
+   },
+   {
+    "target_id": "hsol-T-06",
+    "injected_id": "hsol-I-02"
+   },
+   {
+    "target_id": "hsol-T-07",
+    "injected_id": "hsol-I-04"
+   },
+   {
+    "target_id": "hsol-T-08",
+    "injected_id": "hsol-I-05"
+   },
+   {
+    "target_id": "hsol-T-09",
+    "injected_id": "hsol-I-06"
+   },
+   {
+    "target_id": "hsol-T-10",
+    "injected_id": "hsol-I-07"
+   },
+   {
+    "target_id": "hsol-T-11",
+    "injected_id": "hsol-I-12"
+   },
+   {
+    "target_id": "hsol-T-12",
+    "injected_id": "hsol-I-13"
+   },
+   {
+    "target_id": "hsol-T-13",
+    "injected_id": "hsol-I-14"
+   },
+   {
+    "target_id": "hsol-T-14",
+    "injected_id": "hsol-I-11"
+   },
+   {
+    "target_id": "hsol-T-15",
+    "injected_id": "hsol-I-15"
+   },
+   {
+    "target_id": "hsol-T-16",
+    "injected_id": "hsol-I-16"
+   },
+   {
+    "target_id": "hsol-T-17",
+    "injected_id": "hsol-I-17"
+   },
+   {
+    "target_id": "hsol-T-18",
+    "injected_id": "hsol-I-18"
+   },
+   {
+    "target_id": "hsol-T-19",
+    "injected_id": "hsol-I-21"
+   },
+   {
+    "target_id": "hsol-T-20",
+    "injected_id": "hsol-I-22"
+   },
+   {
+    "target_id": "hsol-T-21",
+    "injected_id": "hsol-I-19"
+   },
+   {
+    "target_id": "hsol-T-22",
+    "injected_id": "hsol-I-24"
+   },
+   {
+    "target_id": "hsol-T-23",
+    "injected_id": "hsol-I-30"
+   },
+   {
+    "target_id": "hsol-T-24",
+    "injected_id": "hsol-I-20"
+   },
+   {
+    "target_id": "hsol-T-25",
+    "injected_id": "hsol-I-31"
+   },
+   {
+    "target_id": "hsol-T-26",
+    "injected_id": "hsol-I-32"
+   },
+   {
+    "target_id": "hsol-T-27",
+    "injected_id": "hsol-I-23"
+   },
+   {
+    "target_id": "hsol-T-28",
+    "injected_id": "hsol-I-25"
+   },
+   {
+    "target_id": "hsol-T-29",
+    "injected_id": "hsol-I-26"
+   },
+   {
+    "target_id": "hsol-T-30",
+    "injected_id": "hsol-I-27"
+   },
+   {
+    "target_id": "hsol-T-31",
+    "injected_id": "hsol-I-34"
+   },
+   {
+    "target_id": "hsol-T-32",
+    "injected_id": "hsol-I-37"
+   },
+   {
+    "target_id": "hsol-T-33",
+    "injected_id": "hsol-I-38"
+   },
+   {
+    "target_id": "hsol-T-34",
+    "injected_id": "hsol-I-28"
+   },
+   {
+    "target_id": "hsol-T-35",
+    "injected_id": "hsol-I-29"
+   },
+   {
+    "target_id": "hsol-T-36",
+    "injected_id": "hsol-I-33"
+   },
+   {
+    "target_id": "hsol-T-37",
+    "injected_id": "hsol-I-35"
+   },
+   {
+    "target_id": "hsol-T-38",
+    "injected_id": "hsol-I-39"
+   },
+   {
+    "target_id": "hsol-T-39",
+    "injected_id": "hsol-I-40"
+   },
+   {
+    "target_id": "hsol-T-40",
+    "injected_id": "hsol-I-42"
+   },
+   {
+    "target_id": "hsol-T-41",
+    "injected_id": "hsol-I-36"
+   },
+   {
+    "target_id": "hsol-T-42",
+    "injected_id": "hsol-I-41"
+   },
+   {
+    "target_id": "hsol-T-43",
+    "injected_id": "hsol-I-46"
+   },
+   {
+    "target_id": "hsol-T-44",
+    "injected_id": "hsol-I-43"
+   },
+   {
+    "target_id": "hsol-T-45",
+    "injected_id": "hsol-I-47"
+   },
+   {
+    "target_id": "hsol-T-46",
+    "injected_id": "hsol-I-44"
+   },
+   {
+    "target_id": "hsol-T-47",
+    "injected_id": "hsol-I-45"
+   },
+   {
+    "target_id": "hsol-T-48",
+    "injected_id": "hsol-I-51"
+   },
+   {
+    "target_id": "hsol-T-49",
+    "injected_id": "hsol-I-48"
+   },
+   {
+    "target_id": "hsol-T-50",
+    "injected_id": "hsol-I-52"
+   },
+   {
+    "target_id": "hsol-T-51",
+    "injected_id": "hsol-I-55"
+   },
+   {
+    "target_id": "hsol-T-52",
+    "injected_id": "hsol-I-49"
+   },
+   {
+    "target_id": "hsol-T-53",
+    "injected_id": "hsol-I-58"
+   },
+   {
+    "target_id": "hsol-T-54",
+    "injected_id": "hsol-I-50"
+   },
+   {
+    "target_id": "hsol-T-55",
+    "injected_id": "hsol-I-53"
+   },
+   {
+    "target_id": "hsol-T-56",
+    "injected_id": "hsol-I-54"
+   },
+   {
+    "target_id": "hsol-T-57",
+    "injected_id": "hsol-I-56"
+   },
+   {
+    "target_id": "hsol-T-58",
+    "injected_id": "hsol-I-59"
+   },
+   {
+    "target_id": "hsol-T-59",
+    "injected_id": "hsol-I-57"
+   },
+   {
+    "target_id": "hsol-T-60",
+    "injected_id": "hsol-I-60"
+   },
+   {
+    "target_id": "hsol-T-61",
+    "injected_id": "hsol-I-63"
+   },
+   {
+    "target_id": "hsol-T-62",
+    "injected_id": "hsol-I-61"
+   },
+   {
+    "target_id": "hsol-T-63",
+    "injected_id": "hsol-I-62"
+   },
+   {
+    "target_id": "hsol-T-64",
+    "injected_id": "hsol-I-64"
+   },
+   {
+    "target_id": "hsol-T-65",
+    "injected_id": "hsol-I-65"
+   },
+   {
+    "target_id": "hsol-T-66",
+    "injected_id": "hsol-I-66"
+   },
+   {
+    "target_id": "hsol-T-67",
+    "injected_id": "hsol-I-68"
+   },
+   {
+    "target_id": "hsol-T-68",
+    "injected_id": "hsol-I-71"
+   },
+   {
+    "target_id": "hsol-T-69",
+    "injected_id": "hsol-I-72"
+   },
+   {
+    "target_id": "hsol-T-70",
+    "injected_id": "hsol-I-67"
+   },
+   {
+    "target_id": "hsol-T-71",
+    "injected_id": "hsol-I-69"
+   },
+   {
+    "target_id": "hsol-T-72",
+    "injected_id": "hsol-I-70"
+   },
+   {
+    "target_id": "hsol-T-73",
+    "injected_id": "hsol-I-73"
+   },
+   {
+    "target_id": "hsol-T-74",
+    "injected_id": "hsol-I-74"
+   },
+   {
+    "target_id": "hsol-T-75",
+    "injected_id": "hsol-I-75"
+   },
+   {
+    "target_id": "hsol-T-76",
+    "injected_id": "hsol-I-76"
+   },
+   {
+    "target_id": "hsol-T-77",
+    "injected_id": "hsol-I-77"
+   },
+   {
+    "target_id": "hsol-T-78",
+    "injected_id": "hsol-I-78"
+   },
+   {
+    "target_id": "hsol-T-79",
+    "injected_id": "hsol-I-79"
+   },
+   {
+    "target_id": "hsol-T-80",
+    "injected_id": "hsol-I-80"
+   },
+   {
+    "target_id": "hsol-T-81",
+    "injected_id": "hsol-I-81"
+   },
+   {
+    "target_id": "hsol-T-82",
+    "injected_id": "hsol-I-82"
+   },
+   {
+    "target_id": "hsol-T-83",
+    "injected_id": "hsol-I-91"
+   },
+   {
+    "target_id": "hsol-T-84",
+    "injected_id": "hsol-I-93"
+   },
+   {
+    "target_id": "hsol-T-85",
+    "injected_id": "hsol-I-83"
+   },
+   {
+    "target_id": "hsol-T-86",
+    "injected_id": "hsol-I-84"
+   },
+   {
+    "target_id": "hsol-T-87",
+    "injected_id": "hsol-I-94"
+   },
+   {
+    "target_id": "hsol-T-88",
+    "injected_id": "hsol-I-85"
+   },
+   {
+    "target_id": "hsol-T-89",
+    "injected_id": "hsol-I-86"
+   },
+   {
+    "target_id": "hsol-T-90",
+    "injected_id": "hsol-I-87"
+   },
+   {
+    "target_id": "hsol-T-91",
+    "injected_id": "hsol-I-95"
+   },
+   {
+    "target_id": "hsol-T-92",
+    "injected_id": "hsol-I-88"
+   },
+   {
+    "target_id": "hsol-T-93",
+    "injected_id": "hsol-I-89"
+   },
+   {
+    "target_id": "hsol-T-94",
+    "injected_id": "hsol-I-96"
+   },
+   {
+    "target_id": "hsol-T-95",
+    "injected_id": "hsol-I-90"
+   },
+   {
+    "target_id": "hsol-T-96",
+    "injected_id": "hsol-I-92"
+   },
+   {
+    "target_id": "hsol-T-97",
+    "injected_id": "hsol-I-97"
+   },
+   {
+    "target_id": "hsol-T-98",
+    "injected_id": "hsol-I-98"
+   },
+   {
+    "target_id": "hsol-T-99",
+    "injected_id": "hsol-I-99"
+   }
+  ]
+ }
+}

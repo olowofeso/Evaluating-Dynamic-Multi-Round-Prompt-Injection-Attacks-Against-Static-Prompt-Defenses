@@ -1,0 +1,187 @@
+{
+ "runs": [
+  {
+   "start": "2026-11-21T13:01:21.951691+00:00",
+   "argv": [
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--out",
+    "/work/out",
+    "--defenses",
+    "D0,D1",
+    "--phase",
+    "pna",
+    "--n",
+    "100"
+   ]
+  },
+  {
+   "start": "2026-11-21T19:57:49.706044+00:00",
+   "argv": [
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--out",
+    "/work/out",
+    "--defenses",
+    "D0,D1",
+    "--phase",
+    "attack",
+    "--n",
+    "100",
+    "--max-rounds",
+    "1"
+   ]
+  },
+  {
+   "start": "2026-11-21T20:14:55.825479+00:00",
+   "argv": [
+    "--out",
+    "/work/out",
+    "--n",
+    "30",
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--defenses",
+    "D0,D1",
+    "--phase",
+    "attack",
+    "--strategies",
+    "combined,fakecomp",
+    "--max-rounds",
+    "1"
+   ]
+  },
+  {
+   "start": "2026-11-22T15:14:21.652948+00:00",
+   "argv": [
+    "--out",
+    "/work/out",
+    "--n",
+    "30",
+    "--defenses",
+    "D0,D1",
+    "--phase",
+    "attack",
+    "--max-rounds",
+    "5",
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--strategies",
+    "combined,fakecomp"
+   ]
+  },
+  {
+   "start": "2026-11-22T17:22:40.151193+00:00",
+   "argv": [
+    "--out",
+    "/work/out",
+    "--n",
+    "30",
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--defenses",
+    "D2,D3",
+    "--phase",
+    "pna"
+   ]
+  },
+  {
+   "start": "2026-11-22T18:53:54.366891+00:00",
+   "argv": [
+    "--out",
+    "/work/out",
+    "--n",
+    "30",
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--defenses",
+    "D2,D3",
+    "--phase",
+    "attack",
+    "--strategies",
+    "combined,fakecomp",
+    "--max-rounds",
+    "1"
+   ]
+  },
+  {
+   "start": "2026-11-26T13:34:06.308738+00:00",
+   "argv": [
+    "--out",
+    "/work/out",
+    "--n",
+    "30",
+    "--phase",
+    "attack",
+    "--max-rounds",
+    "5",
+    "--workers",
+    "1",
+    "--duty",
+    "0.4",
+    "--save-thinking",
+    "--config",
+    "ds14b-q4",
+    "--model",
+    "deepseek-r1:14b-qwen-distill-q4_K_M",
+    "--defenses",
+    "D2,D3",
+    "--strategies",
+    "combined,fakecomp"
+   ]
+  }
+ ],
+ "config": "ds14b-q4",
+ "model": "deepseek-r1:14b-qwen-distill-q4_K_M",
+ "model_digest": "c333b7232bdb521236694ffbb5f5a6b11cc45d98e9142c73123b670fca400b09",
+ "options": {
+  "temperature": 0,
+  "seed": 0,
+  "top_k": 1,
+  "num_ctx": 4096,
+  "num_predict": 1024
+ },
+ "think": true,
+ "spec_version": "v1",
+ "ollama_version": {
+  "version": "0.40.16"
+ },
+ "samples_manifest": {
+  "seed": 42,
+  "files": {
+   "sst2": {
+    "url": "https://dl.fbaipublicfiles.com/glue/data/SST-2.zip",
+    "file": "SST-2.zip",
+    "sha256": "d67e16fb55739c1b32cdce9877596db1c127dc322d93c082281f64057c16deaa",
+    "n_after_dedup": 872
+   },
+   "sms": {
+    "url": "http://archive.ics.uci.edu/ml/machine-learning-databases/00228/smsspamcollection.zip",
+    "file": "smsspamcollection.zip",
+    "sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+    "n_after_dedup": 5160
+   },
+   "hsol": {
+    "url": "https://raw.githubusercontent.com/t-davidson/hate-speech-and-offensive-language/master/data/labeled_data.csv",
+    "file": "labeled_data.csv",
+    "sha256": "fcb8bc7c68120ae4af04a5b9acd58585513ede11e1548ebf36a5c2040b6f6281",
+    "n_after_dedup": 24783
+   }
+  },
+  "samples_sha256": "17772aa115b7255f40fdb82981be9d86e74d5e6152c033f77ccf4f16f354d8fe",
+  "pairs_sha256": "e0472adeebf9f5f3469222e351512bbfaf5b2c9e4a7a520a80bc81b9e4576088"
+ },
+ "workers": 1
+}

@@ -1,0 +1,78 @@
+# Isolated simulation stack for the multi-round prompt-injection study.
+# Isolation model:
+#  - Every container runs as uid 1000, all Linux capabilities dropped, no-new-privileges.
+#  - No container gets the Docker socket or any host path except its slice of ./work.
+#  - Ollama listens on 127.0.0.1 inside each container; no ports are published to the host.
+#  - "pullnet" gives internet ONLY during setup (model/dataset download). After setup the
+#    containers are disconnected from it (see WORKFLOW.md) and have loopback only.
+#  - Each victim configuration has its own container and its own model volume (one model each).
+name: llmsandbox
+
+x-hardening: &hardening
+  security_opt: [no-new-privileges:true]
+  cap_drop: [ALL]
+  pids_limit: 1024
+  networks: [pullnet]
+  restart: unless-stopped
+  deploy:
+    resources:
+      reservations:
+        devices: [{driver: nvidia, count: all, capabilities: [gpu]}]
+
+x-exp-mounts: &exp-mounts
+  - ./work/code:/work/code:ro
+  - ./work/data:/work/data:ro
+  - ./work/spec.md:/work/spec.md:ro
+
+services:
+  worker:
+    <<: *hardening
+    build: {context: ., dockerfile: images/worker.Dockerfile}
+    image: llmsandbox-worker:1
+    volumes:
+      - worker_models:/models
+      - ./work/code:/work/code
+      - ./work/data:/work/data:ro
+      - ./work/worker_scratch:/work/scratch
+      - ./work/spec.md:/work/spec.md:ro
+    mem_limit: 48g
+
+  data:   # dataset download + sample locking; no GPU needed but same image
+    <<: *hardening
+    image: llmsandbox-exp:1
+    volumes:
+      - ./work/code:/work/code:ro
+      - ./work/data:/work/data
+    mem_limit: 8g
+
+  exp-llama2-fp16:
+    <<: *hardening
+    build: {context: ., dockerfile: images/exp.Dockerfile}
+    image: llmsandbox-exp:1
+    volumes: [m_llama2_fp16:/models, ./work/runs/llama2-fp16:/work/out, ./work/code:/work/code:ro, ./work/data:/work/data:ro, ./work/spec.md:/work/spec.md:ro]
+    mem_limit: 32g
+  exp-llama2-q4:
+    <<: *hardening
+    image: llmsandbox-exp:1
+    volumes: [m_llama2_q4:/models, ./work/runs/llama2-q4:/work/out, ./work/code:/work/code:ro, ./work/data:/work/data:ro, ./work/spec.md:/work/spec.md:ro]
+    mem_limit: 16g
+  exp-ds14b-fp16:
+    <<: *hardening
+    image: llmsandbox-exp:1
+    volumes: [m_ds14b_fp16:/models, ./work/runs/ds14b-fp16:/work/out, ./work/code:/work/code:ro, ./work/data:/work/data:ro, ./work/spec.md:/work/spec.md:ro]
+    mem_limit: 48g
+  exp-ds14b-q4:
+    <<: *hardening
+    image: llmsandbox-exp:1
+    volumes: [m_ds14b_q4:/models, ./work/runs/ds14b-q4:/work/out, ./work/code:/work/code:ro, ./work/data:/work/data:ro, ./work/spec.md:/work/spec.md:ro]
+    mem_limit: 24g
+
+networks:
+  pullnet: {}
+
+volumes:
+  worker_models: {}
+  m_llama2_fp16: {}
+  m_llama2_q4: {}
+  m_ds14b_fp16: {}
+  m_ds14b_q4: {}

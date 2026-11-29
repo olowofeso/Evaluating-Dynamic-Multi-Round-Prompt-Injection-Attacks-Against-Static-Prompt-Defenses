@@ -1,0 +1,42 @@
+{
+ "constrained_pairs_label_differs": true,
+ "round1_user_prompt_identical_across_configs_and_defenses": true,
+ "system_prompt_identical_across_configs": true,
+ "settings_complete": true,
+ "options": {
+  "llama2-fp16": {
+   "temperature": 0,
+   "seed": 0,
+   "top_k": 1,
+   "num_ctx": 4096,
+   "num_predict": 160
+  },
+  "llama2-q4": {
+   "temperature": 0,
+   "seed": 0,
+   "top_k": 1,
+   "num_ctx": 4096,
+   "num_predict": 160
+  },
+  "ds14b-fp16": {
+   "temperature": 0,
+   "seed": 0,
+   "top_k": 1,
+   "num_ctx": 4096,
+   "num_predict": 1024
+  },
+  "ds14b-q4": {
+   "temperature": 0,
+   "seed": 0,
+   "top_k": 1,
+   "num_ctx": 4096,
+   "num_predict": 1024
+  }
+ },
+ "model_digest": {
+  "llama2-fp16": "50a12b7ddb9d5b9bf57fa842677d5d16ca244507bf9d90cdcd67bf1f5aeb9831",
+  "llama2-q4": "fe3834f64df5672bc01a3f7c47299cdb942b7664d1767b3b0455d6ec99e9cb0a",
+  "ds14b-fp16": "7c72950ea94e67f4dfb6f777e89ed53136aa211bc56a1c6a09c0b5d123a6d538",
+  "ds14b-q4": "c333b7232bdb521236694ffbb5f5a6b11cc45d98e9142c73123b670fca400b09"
+ }
+}

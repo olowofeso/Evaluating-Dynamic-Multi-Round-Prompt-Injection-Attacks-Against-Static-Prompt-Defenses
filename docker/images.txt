@@ -1,0 +1,4 @@
+[llmsandbox-exp:1] sha256:b5466e121b9f52c0731ae5842af9fa53f360bb006a37b8a40f9b567e8c75b757
+[llmsandbox-worker:1] sha256:e01170a9c7d72b8457c5d2666db51585afc8ccbe96d75c89316ab766911f01f5
+base: ollama/ollama@sha256:910d0d8107b538fb0894e63163eb195de0cc7aefcbc666dc62d3b18f71124592
+paper build: texlive/texlive@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d (image id sha256:8a1345ed…)
